@@ -1015,18 +1015,6 @@
       "note": ""
     },
     {
-      "id": "fd12587e-e5b2-57d7-9a65-0423f0b21eed",
-      "name": "psaiceex.net",
-      "scope": "fqdn",
-      "matchKind": "literal",
-      "pattern": "psaiceex.net",
-      "isEnabled": true,
-      "rank": 0,
-      "action": "block",
-      "note": "",
-      "literalOperator": "exact"
-    },
-    {
       "id": "1daf2c67-b6db-5f61-8e67-e31c17075df9",
       "name": "js.allporncomic.com",
       "scope": "fqdn",
@@ -1094,18 +1082,6 @@
       "rank": 0,
       "action": "block",
       "note": ""
-    },
-    {
-      "id": "c36635a9-56a3-597e-a92a-ce1baa1b335f",
-      "name": "d2wpknqle9nuv8.cloudfront.net",
-      "scope": "fqdn",
-      "matchKind": "literal",
-      "pattern": "d2wpknqle9nuv8.cloudfront.net",
-      "isEnabled": true,
-      "rank": 0,
-      "action": "block",
-      "note": "",
-      "literalOperator": "exact"
     },
     {
       "id": "15b22b32-e003-5f75-9a2d-3852ad71ac6e",
@@ -1181,18 +1157,6 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "pub.searchnova.net",
-      "isEnabled": true,
-      "rank": 0,
-      "action": "block",
-      "note": "",
-      "literalOperator": "exact"
-    },
-    {
-      "id": "cf5a0628-0bf9-5fd5-8d43-9da1733b3abf",
-      "name": "perfotrack.com",
-      "scope": "fqdn",
-      "matchKind": "literal",
-      "pattern": "perfotrack.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -1297,6 +1261,54 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "willow-assets.space",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "0450a264-3288-578e-8aa9-64e1c3fc37a6",
+      "name": "maple-grid.quiet-amber-cdn-63.workers.dev",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "maple-grid.quiet-amber-cdn-63.workers.dev",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "dddb7973-4068-5661-a34a-d82cc47ead9e",
+      "name": "ember-relay.quartz-meadow-cdn-79.workers.dev",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "ember-relay.quartz-meadow-cdn-79.workers.dev",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "63c89577-f252-52e8-99ee-6e5c0d424937",
+      "name": "tidal-fern.quartz-meadow-cdn-79.workers.dev",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "tidal-fern.quartz-meadow-cdn-79.workers.dev",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "931387d6-b0f0-5265-9cb6-185c7f323a64",
+      "name": "tidal-fern.nova-echo-cdn-34.workers.dev",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "tidal-fern.nova-echo-cdn-34.workers.dev",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -2315,6 +2327,39 @@
       "literalOperator": "exact"
     },
     {
+      "id": "d77877ea-10e1-5cf2-8105-49788e9eba38",
+      "name": "pimpbunny.com/js/popunder-inject.js",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?pimpbunny\\.com(?::[0-9]+)?/js/popunder\\-inject\\.js",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
+      "id": "cbe14f1e-b5ad-5609-886b-17d92537783d",
+      "name": "/do2/*/vast?",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "/do2/.*/vast\\?",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
+      "id": "4197aaf7-de9b-552f-aac3-36a4aafff798",
+      "name": "/do2/*/vast|",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "/do2/.*/vast$",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
       "id": "00099d2c-a1e3-561d-a7e6-9f01da80fc24",
       "name": "filmex.to/api/antiadblock",
       "scope": "url",
@@ -2839,6 +2884,18 @@
       "rank": 0,
       "action": "block",
       "note": ""
+    },
+    {
+      "id": "e44f0f27-743a-5227-b03d-9d33182bf602",
+      "name": "doeeyeddear.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "doeeyeddear.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
     },
     {
       "id": "9c258148-6cb2-57be-a183-0a78fd68840d",
@@ -3742,18 +3799,6 @@
       "literalOperator": "exact"
     },
     {
-      "id": "1994001d-6884-597e-bc7c-ca3bc43cc909",
-      "name": "fzj3v7sch2xg5gosh60vpkrth5c6cngvj5ivd9kg5ajcdl2vlp2ocj5fjbto.me",
-      "scope": "fqdn",
-      "matchKind": "literal",
-      "pattern": "fzj3v7sch2xg5gosh60vpkrth5c6cngvj5ivd9kg5ajcdl2vlp2ocj5fjbto.me",
-      "isEnabled": true,
-      "rank": 0,
-      "action": "block",
-      "note": "",
-      "literalOperator": "exact"
-    },
-    {
       "id": "e0f766d2-b211-57e5-87ac-cee755ae017a",
       "name": "pornone.com/js/combined.js",
       "scope": "url",
@@ -3900,18 +3945,6 @@
       "rank": 0,
       "action": "block",
       "note": ""
-    },
-    {
-      "id": "1b021d78-7aa9-52d7-b69d-40ddb8da8d73",
-      "name": "ligheechoagool.com",
-      "scope": "fqdn",
-      "matchKind": "literal",
-      "pattern": "ligheechoagool.com",
-      "isEnabled": true,
-      "rank": 0,
-      "action": "block",
-      "note": "",
-      "literalOperator": "exact"
     },
     {
       "id": "4175c3ab-34f1-5cd5-9983-309a7d240521",
@@ -8458,6 +8491,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "f01cfa08-6ed9-5585-8ae6-4a865736ca72",
+      "name": "4jis50fg.xyz",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "4jis50fg.xyz",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "56653641-ef17-5559-835c-beaad1fd7fcd",
       "name": "speechma.com/anti-adblocker.js",
       "scope": "url",
@@ -10676,6 +10721,85 @@
       "literalOperator": "exact"
     },
     {
+      "id": "a46a5dc4-eb9b-5df8-8eab-30a8abea5868",
+      "name": "ironedbaloounfitly.cfd",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "ironedbaloounfitly.cfd",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "34b88086-a70a-584b-98e0-9f81e2a47fd7",
+      "name": "worncalmy.cfd",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "worncalmy.cfd",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "c040a26b-e2e8-5138-a1f7-6932151afe33",
+      "name": "webtoons.com/ad/",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?webtoons\\.com(?::[0-9]+)?/ad/",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
+      "id": "7a3cfa39-5a5a-5166-a668-7793d93e43c9",
+      "name": "sulasok.mom/intro-video-webp.php",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?sulasok\\.mom(?::[0-9]+)?/intro\\-video\\-webp\\.php",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
+      "id": "729cad31-1e91-5f19-8a41-7379ee6b7b24",
+      "name": "sulasokvid.icu/intro-video-webp.php",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?sulasokvid\\.icu(?::[0-9]+)?/intro\\-video\\-webp\\.php",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
+      "id": "aeeb1137-9ec6-5010-b1c2-31041a43af2e",
+      "name": "sulasokvids.icu/intro-video-webp.php",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?sulasokvids\\.icu(?::[0-9]+)?/intro\\-video\\-webp\\.php",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
+      "id": "cd00d997-9646-5ade-b6b2-3f9d9418941e",
+      "name": "polybuzz.ai/api/ad/",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?polybuzz\\.ai(?::[0-9]+)?/api/ad/",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
       "id": "84a5527e-c867-512c-a3eb-273724daf14b",
       "name": "rdrclk.com",
       "scope": "fqdn",
@@ -10732,6 +10856,18 @@
       "rank": 0,
       "action": "block",
       "note": ""
+    },
+    {
+      "id": "166078e8-d346-5dba-9a04-576b511f698d",
+      "name": "centratag.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "centratag.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
     },
     {
       "id": "d42e2fbb-b936-522f-8e2b-77c1651d54fc",
@@ -11152,6 +11288,30 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "byebye.pro",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "cc2afe46-a12a-5d07-ae54-d4d4d4e487b0",
+      "name": "acquaintjokinglyscoring.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "acquaintjokinglyscoring.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "dbb8e7c2-fbad-5a0c-8da4-4ea8eba0fde0",
+      "name": "gajukogyxywahu.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "gajukogyxywahu.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -11618,6 +11778,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "adfractal.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "8feeb892-2f83-5ec5-a2e2-4deba2827e5c",
+      "name": "admediacore.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "admediacore.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -15577,6 +15749,17 @@
       "note": ""
     },
     {
+      "id": "f275a2c9-e301-528a-bc52-24310123ab56",
+      "name": ".ad--exco",
+      "selector": ".ad--exco",
+      "domains": [
+        "slate.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
       "id": "1c82cf0b-5735-5f5d-8d7a-e137db735953",
       "name": ".slate-ad",
       "selector": ".slate-ad",
@@ -18582,17 +18765,6 @@
       "note": ""
     },
     {
-      "id": "a1ba2647-9e8d-511e-ba91-ba2f612ee761",
-      "name": "ins.adsbygoogle",
-      "selector": "ins.adsbygoogle",
-      "domains": [
-        "unlockapk.com"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
       "id": "ecdf237f-0997-5409-a0b2-2024635f1631",
       "name": ".btn-lg.btn-block.btn",
       "selector": ".btn-lg.btn-block.btn",
@@ -18725,13 +18897,12 @@
       "note": ""
     },
     {
-      "id": "5653d454-c9f3-5484-986e-39e563020486",
+      "id": "3e038f46-1ed4-5d23-a9d5-a12189a9a341",
       "name": "[href*=\"allsports4free.online/\"]",
       "selector": "[href*=\"allsports4free.online/\"]",
       "domains": [
         "mlbstream.tv",
         "nbastream.tv",
-        "nflstream.tv",
         "nhlstream.tv"
       ],
       "isEnabled": true,
@@ -19206,105 +19377,6 @@
       "selector": "[href^=\"https://www.maniac.de/linkout/\"]",
       "domains": [
         "maniac.de"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "85b3049f-5622-52e0-ae65-8491dc9b2134",
-      "name": ".box.rltdsldr",
-      "selector": ".box.rltdsldr",
-      "domains": [
-        "cambro.tv"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "bf5e4bea-2d81-5131-8029-0455c0b6cc7e",
-      "name": ".bttsptt.box",
-      "selector": ".bttsptt.box",
-      "domains": [
-        "cambro.tv"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "cec27974-461e-53f9-b01a-8ee1f4ad775b",
-      "name": "[href^=\"https://go.strpjmp.com\"]",
-      "selector": "[href^=\"https://go.strpjmp.com\"]",
-      "domains": [
-        "cambro.tv"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "537724b3-000e-5284-94a3-26ee4cc18bd6",
-      "name": "#kt_player > [href^=\"https://www.cambro.tv/\"]",
-      "selector": "#kt_player > [href^=\"https://www.cambro.tv/\"]",
-      "domains": [
-        "cambro.tv"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "3e3cbec7-9ee1-51b6-bf93-4fc3e2cd15f6",
-      "name": ".crak_cams_ctn",
-      "selector": ".crak_cams_ctn",
-      "domains": [
-        "cambro.tv"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "548be3e0-2c2a-5d30-b422-f9941ea2f29f",
-      "name": ".fp-brand",
-      "selector": ".fp-brand",
-      "domains": [
-        "cambro.tv"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "267e1b1e-b389-5192-be0d-3c9e590735e9",
-      "name": "[href^=\"https://t.grtya.com/\"]",
-      "selector": "[href^=\"https://t.grtya.com/\"]",
-      "domains": [
-        "cambro.tv"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "0065a6bd-c220-533c-aaee-0583ee736139",
-      "name": "[href^=\"https://fhgte.com/\"]",
-      "selector": "[href^=\"https://fhgte.com/\"]",
-      "domains": [
-        "cambro.tv"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "51e735fc-ce9f-5f64-81f1-0f73acd3ff9f",
-      "name": "[href^=\"https://bongacams11.com/\"]",
-      "selector": "[href^=\"https://bongacams11.com/\"]",
-      "domains": [
-        "cambro.tv"
       ],
       "isEnabled": true,
       "rank": 0,
@@ -20045,34 +20117,24 @@
       "note": ""
     },
     {
-      "id": "83562ff3-f5e1-5591-8d48-835b2ea7da80",
+      "id": "3cb9ae4d-849c-5e94-8505-1373f052ce41",
       "name": ".cams-widget",
       "selector": ".cams-widget",
       "domains": [
         "letmejerk.com",
-        "letmejerk2.com",
-        "letmejerk3.com",
-        "letmejerk4.com",
-        "letmejerk5.com",
-        "letmejerk6.com",
-        "letmejerk7.com"
+        "letmejerk3.com"
       ],
       "isEnabled": true,
       "rank": 0,
       "note": ""
     },
     {
-      "id": "3814878b-e3a8-5bff-ab05-3f42e8271f90",
+      "id": "038ace54-42f3-5d5b-93c6-3803da27af00",
       "name": "[class^=\"lmj\"]",
       "selector": "[class^=\"lmj\"]",
       "domains": [
         "letmejerk.com",
-        "letmejerk2.com",
-        "letmejerk3.com",
-        "letmejerk4.com",
-        "letmejerk5.com",
-        "letmejerk6.com",
-        "letmejerk7.com"
+        "letmejerk3.com"
       ],
       "isEnabled": true,
       "rank": 0,
@@ -20643,39 +20705,6 @@
       "note": ""
     },
     {
-      "id": "69fecfec-5860-58e6-96ce-82f605f44a5b",
-      "name": "[src^=\"/addons/\"]",
-      "selector": "[src^=\"/addons/\"]",
-      "domains": [
-        "01fmovies.com"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "ad58fc13-9ac4-5670-8df5-28d18864f46a",
-      "name": ".jw-logo",
-      "selector": ".jw-logo",
-      "domains": [
-        "01fmovies.com"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "c9f60516-4b5e-58d9-8de2-483a176e7d5d",
-      "name": ".ico.close",
-      "selector": ".ico.close",
-      "domains": [
-        "01fmovies.com"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
       "id": "c2214ea7-98c8-53b6-bd05-53d6fabddc2d",
       "name": ".unreel-player-overlay",
       "selector": ".unreel-player-overlay",
@@ -21000,17 +21029,6 @@
       "selector": ".ads",
       "domains": [
         "up-load.io"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "ae8663bc-c483-537e-98cf-f6b01d2e4cf9",
-      "name": "#blockblockA",
-      "selector": "#blockblockA",
-      "domains": [
-        "f1livegp.net"
       ],
       "isEnabled": true,
       "rank": 0,
@@ -22717,28 +22735,6 @@
       "note": ""
     },
     {
-      "id": "8de960ee-4630-58af-a542-f529faefa1b2",
-      "name": ".go-hard",
-      "selector": ".go-hard",
-      "domains": [
-        "doofree88.com"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "682d5681-b1a0-5d36-8c66-dffade4b95a9",
-      "name": ".placeholder",
-      "selector": ".placeholder",
-      "domains": [
-        "doofree88.com"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
       "id": "20766c04-78c9-5e5e-9f53-c875a759dcd4",
       "name": "a[href*=\"/go.php?a_aid=\"]",
       "selector": "a[href*=\"/go.php?a_aid=\"]",
@@ -23076,50 +23072,6 @@
       "note": ""
     },
     {
-      "id": "932c897b-63d4-575c-a603-db41f59df1c6",
-      "name": "[src=\"https://imgbaron.com/chrome.ads.png\"]",
-      "selector": "[src=\"https://imgbaron.com/chrome.ads.png\"]",
-      "domains": [
-        "imgbaron.com"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "6516a431-420f-5259-bbed-9f1ddaaa4c74",
-      "name": "p.newsbar_b",
-      "selector": "p.newsbar_b",
-      "domains": [
-        "imgbaron.com"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "e9775744-0fcf-5c1c-9a67-df6221acd55c",
-      "name": "div[style^=\"display: block; position: fixed; z-index\"]",
-      "selector": "div[style^=\"display: block; position: fixed; z-index\"]",
-      "domains": [
-        "imgbaron.com"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "abdf4ce0-e524-56a9-8219-ebb1e2f656a7",
-      "name": "#fadeinbox",
-      "selector": "#fadeinbox",
-      "domains": [
-        "imgbaron.com"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
       "id": "e2642038-cf64-56c6-9b8a-99d7c0e47791",
       "name": ".samBannerUnit",
       "selector": ".samBannerUnit",
@@ -23358,17 +23310,6 @@
       "note": ""
     },
     {
-      "id": "520edb12-6e64-5b29-b181-c8f191a68294",
-      "name": "ins.adsbygoogle",
-      "selector": "ins.adsbygoogle",
-      "domains": [
-        "allkaicerteam.com"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
       "id": "92578fa1-0a92-5df9-84b8-d73dc4f8bd1d",
       "name": ".alerts",
       "selector": ".alerts",
@@ -23385,17 +23326,6 @@
       "selector": ".me-ad-container",
       "domains": [
         "webtor.io"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "3823eafd-1326-5d73-a5a0-ad35db09c5ba",
-      "name": ".rb-ad-leaderboard-container",
-      "selector": ".rb-ad-leaderboard-container",
-      "domains": [
-        "redbox.com"
       ],
       "isEnabled": true,
       "rank": 0,
@@ -23611,33 +23541,11 @@
       "note": ""
     },
     {
-      "id": "65be16f0-8284-58ee-bea0-6b211c58a691",
-      "name": ".banner",
-      "selector": ".banner",
-      "domains": [
-        "shorteet.com"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
       "id": "81c2e32a-379d-5328-a48e-faae6511ebf8",
       "name": "[data-ad-slot]",
       "selector": "[data-ad-slot]",
       "domains": [
         "poring.world"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "5b95459f-ef43-5687-bf6b-132ea2a6429f",
-      "name": ".idmuvi-topbanner-aftermenu",
-      "selector": ".idmuvi-topbanner-aftermenu",
-      "domains": [
-        "lebahmovie.com"
       ],
       "isEnabled": true,
       "rank": 0,
@@ -24150,17 +24058,6 @@
       "note": ""
     },
     {
-      "id": "f6e05d81-1678-5aac-aeae-f22fc5bad8a6",
-      "name": "[href=\"https://bibliotechsuper.com/\"]",
-      "selector": "[href=\"https://bibliotechsuper.com/\"]",
-      "domains": [
-        "bibliotechsuper.com"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
       "id": "c892dfae-9b2b-5414-adb3-f0d33a88a318",
       "name": ".art19-notifications-list",
       "selector": ".art19-notifications-list",
@@ -24199,17 +24096,6 @@
       "selector": "a[href*=\"NativeDisplayAdID\"]",
       "domains": [
         "marketbeat.com"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "23ebe8f0-9fe1-5e25-ab7d-4da1d4900482",
-      "name": "[id*=\"ScriptRoot\"]",
-      "selector": "[id*=\"ScriptRoot\"]",
-      "domains": [
-        "onbatch.my.id"
       ],
       "isEnabled": true,
       "rank": 0,
@@ -30148,17 +30034,6 @@
       "note": ""
     },
     {
-      "id": "4b5335c2-3df8-5025-ba1d-755e944d5d63",
-      "name": "#overlay",
-      "selector": "#overlay",
-      "domains": [
-        "made-by.org"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
       "id": "61b1f551-c564-59ea-baab-7baeac33f5d7",
       "name": ".bannerImage",
       "selector": ".bannerImage",
@@ -30619,7 +30494,7 @@
       "note": ""
     },
     {
-      "id": "93f7c389-8101-5922-abaf-f97678fec8ea",
+      "id": "53f30431-2ee5-5c21-aaa9-d6cb871f5217",
       "name": "ins.adsbygoogle",
       "selector": "ins.adsbygoogle",
       "domains": [
@@ -30633,12 +30508,9 @@
         "lootdb.com",
         "mtabrasil.com.br",
         "nekomeowmeow.com",
-        "numbersinwords.net",
         "oztoml.com",
         "redheadpassions.com",
-        "teknolojiprojeleri.com",
         "tercihiniyap.net",
-        "vww.yggtorrent.fr",
         "walkingenglishman.com",
         "wikihandbk.com"
       ],
@@ -30938,17 +30810,6 @@
       "name": "[href^=\"//mellowads.com/\"]",
       "selector": "[href^=\"//mellowads.com/\"]",
       "domains": [],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "5ec8dbdd-e296-59c4-8ea8-112bdc2477aa",
-      "name": ".bottom-blocks",
-      "selector": ".bottom-blocks",
-      "domains": [
-        "pornhail.com"
-      ],
       "isEnabled": true,
       "rank": 0,
       "note": ""
@@ -31310,14 +31171,13 @@
       "note": ""
     },
     {
-      "id": "00cab11f-da14-5e99-b32d-4e86802beb9f",
+      "id": "6f144a0a-00a1-5e33-a767-3553450cb87c",
       "name": "#link1s-link",
       "selector": "#link1s-link",
       "domains": [
         "dreamcheeky.com",
         "fidlarmusic.com",
         "jncojeans.com",
-        "kiemlua.com",
         "kingsleynyc.com",
         "lucidcam.com",
         "nguyenvanbao.com",
@@ -31331,14 +31191,13 @@
       "note": ""
     },
     {
-      "id": "8fb4c504-2680-5c52-bd3a-0408e2f53588",
+      "id": "878a4cd3-e626-5bae-9e0d-cb430cf30e42",
       "name": "#link1s-wait1",
       "selector": "#link1s-wait1",
       "domains": [
         "dreamcheeky.com",
         "fidlarmusic.com",
         "jncojeans.com",
-        "kiemlua.com",
         "kingsleynyc.com",
         "lucidcam.com",
         "nguyenvanbao.com",
@@ -31352,14 +31211,13 @@
       "note": ""
     },
     {
-      "id": "c0cacd22-d2eb-542c-a4a8-0701268c5e06",
+      "id": "5abc6e55-c6cf-5446-9c08-57f6fc264448",
       "name": "#link1s-generate",
       "selector": "#link1s-generate",
       "domains": [
         "dreamcheeky.com",
         "fidlarmusic.com",
         "jncojeans.com",
-        "kiemlua.com",
         "kingsleynyc.com",
         "lucidcam.com",
         "nguyenvanbao.com",
@@ -32126,17 +31984,6 @@
       "selector": ".AdSenseAboveFoldResponsive",
       "domains": [
         "pholder.com"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "1571f73c-5f53-59f6-b4c1-c9f2e56527cf",
-      "name": ".banner",
-      "selector": ".banner",
-      "domains": [
-        "4cash.me"
       ],
       "isEnabled": true,
       "rank": 0,
@@ -33280,30 +33127,6 @@
       "note": ""
     },
     {
-      "id": "0e754d20-70bc-505f-90fa-711761db4706",
-      "name": ".box.rltd",
-      "selector": ".box.rltd",
-      "domains": [
-        "camflow.tv",
-        "camhoes.tv"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "7dd1b5c4-eeab-5aa8-b41e-b1df699683c7",
-      "name": ".table",
-      "selector": ".table",
-      "domains": [
-        "camflow.tv",
-        "camhoes.tv"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
       "id": "e83cdd1b-2957-5d1c-9eea-6b34777a55b3",
       "name": ".image-link[href^=\"//www.zagvee.com\"]",
       "selector": ".image-link[href^=\"//www.zagvee.com\"]",
@@ -33843,17 +33666,6 @@
       "note": ""
     },
     {
-      "id": "5a477d15-6f59-5f9a-87ca-e50ce42d1ef3",
-      "name": ".plink",
-      "selector": ".plink",
-      "domains": [
-        "family-fuck.net"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
       "id": "b757bdb0-31c4-58fa-9e22-a460da28f708",
       "name": "aside",
       "selector": "aside",
@@ -33892,28 +33704,6 @@
       "selector": "#rock-widget-host",
       "domains": [
         "its.porn"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "f8995e77-124d-5adf-abc5-2d12de664a4e",
-      "name": ".box-main > .blog-item",
-      "selector": ".box-main > .blog-item",
-      "domains": [
-        "miklpro.com"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "24d2cb91-7091-5b19-9723-f3c856cb3ad0",
-      "name": ".banner",
-      "selector": ".banner",
-      "domains": [
-        "miklpro.com"
       ],
       "isEnabled": true,
       "rank": 0,
@@ -34714,17 +34504,6 @@
       "selector": "[href=\"http://toplivesexcams.net\"]",
       "domains": [
         "longporn.xyz"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "48d95521-0ded-5500-943b-0cdc49a3c569",
-      "name": "[href*=\"/go/\"]",
-      "selector": "[href*=\"/go/\"]",
-      "domains": [
-        "movies18.net"
       ],
       "isEnabled": true,
       "rank": 0,
@@ -35545,28 +35324,6 @@
       "note": ""
     },
     {
-      "id": "dd120a97-936f-5ab8-8b8e-1a156a8b750d",
-      "name": ".rmedia",
-      "selector": ".rmedia",
-      "domains": [
-        "mylegalporno.com"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "a99e1687-22a1-5b8c-b01f-ca204fe9e835",
-      "name": ".zone",
-      "selector": ".zone",
-      "domains": [
-        "mylegalporno.com"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
       "id": "affb54b6-a03b-50a5-abfd-551519bb8f9f",
       "name": "[href^=\"/idx.php\"]",
       "selector": "[href^=\"/idx.php\"]",
@@ -35732,28 +35489,6 @@
       "note": ""
     },
     {
-      "id": "a96a8db7-d06c-5578-b7df-ecc267674536",
-      "name": ".sgpb-popup-dialog-main-div-wrapper",
-      "selector": ".sgpb-popup-dialog-main-div-wrapper",
-      "domains": [
-        "romaniataramea.com"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "7e652ca6-cc6f-5686-8fd9-bd9d6d2850bd",
-      "name": ".sgpb-popup-overlay",
-      "selector": ".sgpb-popup-overlay",
-      "domains": [
-        "romaniataramea.com"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
       "id": "714ed4fb-bc95-5338-9af4-a008298578f6",
       "name": ".show-over-1000.async-reklam-placeholder",
       "selector": ".show-over-1000.async-reklam-placeholder",
@@ -35877,50 +35612,6 @@
       "selector": "iframe[style$=\"height: 250px;\"]",
       "domains": [
         "boobsrealm.com"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "2864a13c-18e0-59cb-8c9d-92309cc00409",
-      "name": "[style*=\"decoration\"]:not([style^=\"width\"])",
-      "selector": "[style*=\"decoration\"]:not([style^=\"width\"])",
-      "domains": [
-        "unblocked.name"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "dfb43f69-3d96-5579-b7fb-1a640ba5ae11",
-      "name": ".cborz-bordered",
-      "selector": ".cborz-bordered",
-      "domains": [
-        "unblocked.name"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "3b0694e5-b70a-5a5d-8427-d2bd35db69b8",
-      "name": ".durs-bordered",
-      "selector": ".durs-bordered",
-      "domains": [
-        "unblocked.name"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "a8d2031f-55b6-5299-9e1b-72d290492357",
-      "name": "[id^=\"cookie\"]",
-      "selector": "[id^=\"cookie\"]",
-      "domains": [
-        "unblocked.name"
       ],
       "isEnabled": true,
       "rank": 0,
@@ -36854,24 +36545,22 @@
       "note": ""
     },
     {
-      "id": "af34e523-00b4-524a-9808-f2abb7553d80",
+      "id": "8eb59084-0915-599e-b853-4c6cb9ab27e8",
       "name": "iframe[width=\"300\"]",
       "selector": "iframe[width=\"300\"]",
       "domains": [
-        "crazyblog.in",
-        "studyuo.com"
+        "crazyblog.in"
       ],
       "isEnabled": true,
       "rank": 0,
       "note": ""
     },
     {
-      "id": "d1435eb2-ce2c-5293-a8d7-531b50aedd3c",
+      "id": "228447d9-0f0b-5310-afb6-7776a8af20d5",
       "name": "div[id*=\"_\"][style^=\"min-width\"]",
       "selector": "div[id*=\"_\"][style^=\"min-width\"]",
       "domains": [
-        "crazyblog.in",
-        "studyuo.com"
+        "crazyblog.in"
       ],
       "isEnabled": true,
       "rank": 0,
@@ -37082,17 +36771,6 @@
       "selector": ".vjs-overlay",
       "domains": [
         "xhamster-sexvideos.com"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "d0f52d2f-49d8-5c1c-912d-f7e1281e79c2",
-      "name": "[href=\"/acamateure.html\"]",
-      "selector": "[href=\"/acamateure.html\"]",
-      "domains": [
-        "german-porno-deutsch.info"
       ],
       "isEnabled": true,
       "rank": 0,
@@ -38262,17 +37940,6 @@
       "note": ""
     },
     {
-      "id": "5520c114-65a0-5338-8486-563e9f41d290",
-      "name": ".aside-itempage-col",
-      "selector": ".aside-itempage-col",
-      "domains": [
-        "zetporn.com"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
       "id": "dc830d35-3b71-53ae-af48-a528c59d20fb",
       "name": ".penci-sidebar-widgets.penci-sticky-sidebar.widget-area-1.widget-area > .theiaStickySidebar",
       "selector": ".penci-sidebar-widgets.penci-sticky-sidebar.widget-area-1.widget-area > .theiaStickySidebar",
@@ -38973,28 +38640,6 @@
       "note": ""
     },
     {
-      "id": "b457f2cc-0e26-5485-b128-884bf3b07d9f",
-      "name": "#ad_asd",
-      "selector": "#ad_asd",
-      "domains": [
-        "elahmad.com"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "121ebb8f-ab40-5b21-adb0-e13f01e24bb5",
-      "name": "div[id^=\"ads\"]",
-      "selector": "div[id^=\"ads\"]",
-      "domains": [
-        "elahmad.com"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
       "id": "4d4776d2-8d1b-5772-91c2-52f69b9d6531",
       "name": ".SetPageTerms-embeddedDesktopAdWrapper",
       "selector": ".SetPageTerms-embeddedDesktopAdWrapper",
@@ -39077,17 +38722,6 @@
       "selector": "#rladvt",
       "domains": [
         "dinamalar.com"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "2b16cacd-4fc8-5ff1-a6be-ecd1bbb69fd1",
-      "name": ".ai_widget",
-      "selector": ".ai_widget",
-      "domains": [
-        "sqlserveregitimleri.com"
       ],
       "isEnabled": true,
       "rank": 0,
@@ -39704,40 +39338,6 @@
       "note": ""
     },
     {
-      "id": "7e437aa6-af53-5802-b17e-5ee48a35b50a",
-      "name": ".modal__overlay",
-      "selector": ".modal__overlay",
-      "domains": [
-        "1bitspace.com",
-        "mgnet.xyz"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "d78fa031-0cc0-5afd-9aaa-34de516bd4b0",
-      "name": ".active.bnsLayers.is-block-touch.is-grid > .col_12.article-center",
-      "selector": ".active.bnsLayers.is-block-touch.is-grid > .col_12.article-center",
-      "domains": [
-        "mgnet.xyz"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "16e97209-2a83-5a88-8781-c5cbeb4a6027",
-      "name": ".bounceIn.animated.bnsLayers.is-block-touch.is-grid",
-      "selector": ".bounceIn.animated.bnsLayers.is-block-touch.is-grid",
-      "domains": [
-        "mgnet.xyz"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
       "id": "b6cde9a9-e404-5337-96d7-119e1bba6ff0",
       "name": "[id^=\"cookieConsent\"]",
       "selector": "[id^=\"cookieConsent\"]",
@@ -40188,17 +39788,6 @@
       "note": ""
     },
     {
-      "id": "92008e77-85ab-58a1-9305-93be781f0688",
-      "name": ".happy-player-beside",
-      "selector": ".happy-player-beside",
-      "domains": [
-        "dotadostube.com"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
       "id": "8be93bc5-e45a-5c72-9c3d-2ec3960c7765",
       "name": ".widget_custom_html",
       "selector": ".widget_custom_html",
@@ -40343,33 +39932,11 @@
       "note": ""
     },
     {
-      "id": "006b111a-c5e8-5335-a919-340b51b71d70",
-      "name": ".afc_popup",
-      "selector": ".afc_popup",
-      "domains": [
-        "tv247.us"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
       "id": "92695f0f-3aff-59b2-8571-9347cdf35edd",
       "name": ".sticky_ad",
       "selector": ".sticky_ad",
       "domains": [
         "calculator-online.net"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "60a7a2a9-8b44-54b4-8c70-f92fd8b64bbe",
-      "name": "#fakeplayer",
-      "selector": "#fakeplayer",
-      "domains": [
-        "onionplay.io"
       ],
       "isEnabled": true,
       "rank": 0,
@@ -40544,17 +40111,6 @@
       "selector": ".a-772",
       "domains": [
         "washingtoninformer.com"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "fb1d0803-2d00-5afe-9ca4-dab1044a9364",
-      "name": "#quads-myModal",
-      "selector": "#quads-myModal",
-      "domains": [
-        "letsmakeiteasy.tech"
       ],
       "isEnabled": true,
       "rank": 0,
@@ -55166,6 +54722,18 @@
       "note": ""
     },
     {
+      "id": "ccbf031d-a0f0-5624-a612-51da05cdc923",
+      "name": ".f4s-pause-ad",
+      "selector": ".f4s-pause-ad",
+      "domains": [
+        "f4jav.xyz",
+        "f4splay.vip"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
       "id": "d99da53e-9ee8-5180-9405-6bba3cbd91ff",
       "name": "body > div[style*=\"2147483647\"]",
       "selector": "body > div[style*=\"2147483647\"]",
@@ -59494,6 +59062,95 @@
       "note": ""
     },
     {
+      "id": "58caa206-1a00-5091-b5bf-c86d93e8539e",
+      "name": "#adsframe_1",
+      "selector": "#adsframe_1",
+      "domains": [
+        "h-flash.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "b19e4fc9-e381-5575-afd6-692f49b67780",
+      "name": "div[style=\"width:728px;height:110px\"]",
+      "selector": "div[style=\"width:728px;height:110px\"]",
+      "domains": [
+        "h-flash.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "f2c6232a-f7c7-55ff-a676-c26402a00514",
+      "name": ".wpa",
+      "selector": ".wpa",
+      "domains": [
+        "whentostream.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "a89b3988-f8e6-5064-9d90-748c3f5770ae",
+      "name": "#block-61",
+      "selector": "#block-61",
+      "domains": [
+        "whentostream.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "74cce4c7-41fd-582c-b8a1-960743ca2ee6",
+      "name": ".top-header > .ln-container > .row",
+      "selector": ".top-header > .ln-container > .row",
+      "domains": [
+        "whentostream.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "cb9b8268-000a-5323-becc-8c2f99143d10",
+      "name": "#block-60",
+      "selector": "#block-60",
+      "domains": [
+        "whentostream.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "2420c3ec-bdd0-5582-8194-2c76a110954f",
+      "name": ".wordads-tag",
+      "selector": ".wordads-tag",
+      "domains": [
+        "whentostream.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "a02d7b08-8e0c-5850-9952-b463c6098f21",
+      "name": "#gate-layer",
+      "selector": "#gate-layer",
+      "domains": [
+        "sulasokvid.icu",
+        "sulasok.mom"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
       "id": "9cdd154b-7a88-5d05-9932-5c910edbd55c",
       "name": ".fluidprimary, #go_d, .adb_detected > h2",
       "selector": ".fluidprimary, #go_d, .adb_detected > h2",
@@ -61484,6 +61141,28 @@
       "note": ""
     },
     {
+      "id": "253e65a4-4170-5289-8d42-7c2ecc829703",
+      "name": "[href*=\".js\"]",
+      "selector": "[href*=\".js\"]",
+      "domains": [
+        "pahe.plus"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "6d342581-1b9a-5b62-b27f-88744d9b741b",
+      "name": "a[target=\"_blank\"][style*=\"position\"][rel]",
+      "selector": "a[target=\"_blank\"][style*=\"position\"][rel]",
+      "domains": [
+        "intercelestial.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
       "id": "b02f3a95-2632-5331-b8e6-c9620d56406a",
       "name": ".right-sidebar.penci_sidebar.container,.penci-home-popular-posts.container,p,ul,li,[href*=\"s0-greate\"],#sidebar,.post-pagination,.single-breadcrumb.penci-breadcrumb.container,.penci-move-title-above.post-image,#footer-section, .post-related, #comments, .post-share.tags-share-box, .alignleft.wp-caption",
       "selector": ".right-sidebar.penci_sidebar.container,.penci-home-popular-posts.container,p,ul,li,[href*=\"s0-greate\"],#sidebar,.post-pagination,.single-breadcrumb.penci-breadcrumb.container,.penci-move-title-above.post-image,#footer-section, .post-related, #comments, .post-share.tags-share-box, .alignleft.wp-caption",
@@ -61497,9 +61176,9 @@
       "note": ""
     },
     {
-      "id": "87db5965-6492-52c3-9035-c9f050bd0732",
-      "name": "[href*=\"adfractal.com\"]",
-      "selector": "[href*=\"adfractal.com\"]",
+      "id": "7d73e668-c099-5ecc-99af-e0a102bf59e8",
+      "name": "[style*=\"display: block !important;\"]:shadow([id])",
+      "selector": "[style*=\"display: block !important;\"]:shadow([id])",
       "domains": [
         "linegee.net",
         "intercelestial.com",
@@ -61511,10 +61190,56 @@
       "note": ""
     },
     {
-      "id": "469cd7ae-d7cf-55b1-a94b-033cc1724b5d",
+      "id": "4a07276f-d50d-52f0-ae59-573f800fd571",
+      "name": "body[class][style*=\"overflow:\"]:shadow(div[id])",
+      "selector": "body[class][style*=\"overflow:\"]:shadow(div[id])",
+      "domains": [
+        "linegee.net",
+        "intercelestial.com",
+        "teknoasian.com",
+        "pahe.plus"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "d1de03ea-244d-5bc9-95a9-55abfa914924",
+      "name": "[href*=\"adfractal.com\"]",
+      "selector": "[href*=\"adfractal.com\"]",
+      "domains": [
+        "pahe.ink",
+        "linegee.net",
+        "intercelestial.com",
+        "teknoasian.com",
+        "pahe.plus"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "11e850eb-5f1f-58c7-a369-9682ab9bec4b",
+      "name": "[href*=\"admediacore.com\"]",
+      "selector": "[href*=\"admediacore.com\"]",
+      "domains": [
+        "pahe.ink",
+        "linegee.net",
+        "intercelestial.com",
+        "teknoasian.com",
+        "pahe.plus"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "c2a14e2b-9167-5673-accb-d3702eda3dc7",
       "name": "a[href][target=\"_blank\"]",
       "selector": "a[href][target=\"_blank\"]",
       "domains": [
+        "aii.sh",
+        "lnbzi.com",
         "clksz.com",
         "tpi.li",
         "oii.la",
@@ -61525,10 +61250,28 @@
       "note": ""
     },
     {
-      "id": "c23cec7b-4ca0-5692-af54-59159eaff6ac",
+      "id": "b346a6d1-87ab-551b-88aa-a261b03889be",
       "name": ".td-post-template-default.td-container, .banner-inner",
       "selector": ".td-post-template-default.td-container, .banner-inner",
       "domains": [
+        "aii.sh",
+        "lnbzi.com",
+        "clksz.com",
+        "tpi.li",
+        "oii.la",
+        "srnky.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "b0f448bb-a5bf-5a3a-8d05-d7f567267947",
+      "name": "[style*=\"display: block !important;\"]:shadow([id])",
+      "selector": "[style*=\"display: block !important;\"]:shadow([id])",
+      "domains": [
+        "aii.sh",
+        "lnbzi.com",
         "clksz.com",
         "tpi.li",
         "oii.la",

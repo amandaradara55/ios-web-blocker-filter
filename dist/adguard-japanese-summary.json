@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-11-29T23:37:21+00:00",
+  "generatedAt": "2026-12-06T23:49:56+00:00",
   "inputDir": "sources/adguard-japanese",
   "sections": {
     "adservers.txt": {
-      "inputRules": 379,
-      "acceptedBlockRules": 338,
+      "inputRules": 376,
+      "acceptedBlockRules": 339,
       "quarantinedBlockRules": 0,
       "acceptedCosmeticRules": 0,
       "duplicateRules": 0,
       "skipped": {
-        "unsupported_modifier": 41
+        "unsupported_modifier": 37
       }
     },
     "adservers_firstparty.txt": {
@@ -31,13 +31,13 @@
       }
     },
     "antiadblock.txt": {
-      "inputRules": 522,
+      "inputRules": 523,
       "acceptedBlockRules": 0,
       "quarantinedBlockRules": 0,
       "acceptedCosmeticRules": 0,
       "duplicateRules": 0,
       "skipped": {
-        "excluded_section": 522
+        "excluded_section": 523
       }
     },
     "general_elemhide.txt": {
@@ -71,33 +71,33 @@
       }
     },
     "specific.txt": {
-      "inputRules": 10552,
-      "acceptedBlockRules": 770,
+      "inputRules": 10568,
+      "acceptedBlockRules": 768,
       "quarantinedBlockRules": 0,
-      "acceptedCosmeticRules": 7215,
+      "acceptedCosmeticRules": 7227,
       "duplicateRules": 1,
       "skipped": {
-        "advanced_rule": 1054,
+        "advanced_rule": 1051,
         "allowlist": 4,
-        "unsupported_cosmetic_selector": 972,
+        "unsupported_cosmetic_selector": 980,
         "unsupported_domain_scope": 49,
-        "unsupported_modifier": 393,
+        "unsupported_modifier": 394,
         "unsupported_url_pattern": 94
       }
     }
   },
   "totals": {
-    "blockRules": 1182,
+    "blockRules": 1181,
     "disabledBlockRules": 2,
-    "cosmeticRules": 7363,
+    "cosmeticRules": 7375,
     "duplicateRules": 1,
     "skipped": {
-      "advanced_rule": 1054,
+      "advanced_rule": 1051,
       "allowlist": 4,
-      "excluded_section": 1149,
-      "unsupported_cosmetic_selector": 972,
+      "excluded_section": 1150,
+      "unsupported_cosmetic_selector": 980,
       "unsupported_domain_scope": 53,
-      "unsupported_modifier": 781,
+      "unsupported_modifier": 778,
       "unsupported_url_pattern": 94
     }
   }

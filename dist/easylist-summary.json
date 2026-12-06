@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-11-29T23:37:23+00:00",
+  "generatedAt": "2026-12-06T23:49:58+00:00",
   "lists": {
     "easylist": {
-      "inputRules": 79767,
-      "acceptedBlockRules": 49389,
+      "inputRules": 81195,
+      "acceptedBlockRules": 50802,
       "quarantinedBlockRules": 0,
-      "acceptedCosmeticRules": 23274,
+      "acceptedCosmeticRules": 23282,
       "duplicateRules": 4,
       "skipped": {
-        "advanced_rule": 292,
+        "advanced_rule": 293,
         "allowlist": 1092,
-        "unsupported_cosmetic_selector": 649,
+        "unsupported_cosmetic_selector": 655,
         "unsupported_domain_scope": 317,
         "unsupported_modifier": 4527,
         "unsupported_url_pattern": 214,
@@ -18,31 +18,31 @@
       }
     },
     "easyprivacy": {
-      "inputRules": 56912,
-      "acceptedBlockRules": 54642,
+      "inputRules": 56982,
+      "acceptedBlockRules": 54706,
       "quarantinedBlockRules": 0,
       "acceptedCosmeticRules": 2,
-      "duplicateRules": 5,
+      "duplicateRules": 6,
       "skipped": {
-        "advanced_rule": 37,
+        "advanced_rule": 39,
         "allowlist": 862,
         "unsupported_cosmetic_selector": 5,
-        "unsupported_modifier": 969,
+        "unsupported_modifier": 972,
         "unsupported_url_pattern": 390
       }
     }
   },
   "totals": {
-    "acceptedBlockRules": 104031,
+    "acceptedBlockRules": 105508,
     "quarantinedBlockRules": 0,
-    "acceptedCosmeticRules": 23276,
-    "duplicateRules": 9,
+    "acceptedCosmeticRules": 23284,
+    "duplicateRules": 10,
     "skipped": {
-      "advanced_rule": 329,
+      "advanced_rule": 332,
       "allowlist": 1954,
-      "unsupported_cosmetic_selector": 654,
+      "unsupported_cosmetic_selector": 660,
       "unsupported_domain_scope": 317,
-      "unsupported_modifier": 5496,
+      "unsupported_modifier": 5499,
       "unsupported_url_pattern": 604,
       "unsupported_webkit_regex_brace_quantifier": 9
     }
