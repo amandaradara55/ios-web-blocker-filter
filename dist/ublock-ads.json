@@ -2578,6 +2578,18 @@
       "note": ""
     },
     {
+      "id": "7bc1579b-2542-5a0e-82d3-7e6caee569dd",
+      "name": "nsouciwheres.org",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "nsouciwheres.org",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "52c25d8e-98d7-5f60-8862-755d7935eb99",
       "name": "omoneyandfarto.com",
       "scope": "fqdn",
@@ -2600,6 +2612,17 @@
       "action": "block",
       "note": "",
       "literalOperator": "exact"
+    },
+    {
+      "id": "467e3810-6caf-58e5-a6ee-a738259d7b53",
+      "name": "cracked-games.org/js/rt.js",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?cracked\\-games\\.org(?::[0-9]+)?/js/rt\\.js",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
     },
     {
       "id": "97c3f4a1-65f3-5513-ab97-f8f0066cdf59",
@@ -9626,6 +9649,17 @@
       "note": ""
     },
     {
+      "id": "808862c9-08d3-5271-b613-586630b04607",
+      "name": "ilforumdeibrutti.is/js/site-core.js",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?ilforumdeibrutti\\.is(?::[0-9]+)?/js/site\\-core\\.js",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
       "id": "a1dfad75-ad55-53a6-972b-751b9b0ea979",
       "name": "abs.twimg.com/responsive-web/client-web/loader.HomeTimelineAdblockNotice",
       "scope": "url",
@@ -10800,6 +10834,30 @@
       "note": ""
     },
     {
+      "id": "c9d06ebe-d012-5d45-845b-2228e5cc643d",
+      "name": "qzzfaxvnzi.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "qzzfaxvnzi.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "289847a4-bc57-57a7-ac8f-73e03233b5ed",
+      "name": "vjopuvukfukqub.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "vjopuvukfukqub.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "84a5527e-c867-512c-a3eb-273724daf14b",
       "name": "rdrclk.com",
       "scope": "fqdn",
@@ -11766,30 +11824,6 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "cloudfronte.net",
-      "isEnabled": true,
-      "rank": 0,
-      "action": "block",
-      "note": "",
-      "literalOperator": "exact"
-    },
-    {
-      "id": "0affba1b-6882-5264-8fe1-d4fcee38fa9a",
-      "name": "adfractal.com",
-      "scope": "fqdn",
-      "matchKind": "literal",
-      "pattern": "adfractal.com",
-      "isEnabled": true,
-      "rank": 0,
-      "action": "block",
-      "note": "",
-      "literalOperator": "exact"
-    },
-    {
-      "id": "8feeb892-2f83-5ec5-a2e2-4deba2827e5c",
-      "name": "admediacore.com",
-      "scope": "fqdn",
-      "matchKind": "literal",
-      "pattern": "admediacore.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -30641,6 +30675,17 @@
       "note": ""
     },
     {
+      "id": "f131d82d-c528-5449-91b5-2b5e52f44c4d",
+      "name": "#block-8",
+      "selector": "#block-8",
+      "domains": [
+        "portable4pc.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
       "id": "cb9edd6c-783c-553b-a8fa-303dd1282d49",
       "name": "ins.adsbygoogle",
       "selector": "ins.adsbygoogle",
@@ -31032,6 +31077,28 @@
       "selector": ".main-top-ad",
       "domains": [
         "stgeorgeutah.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "84c8d6f9-36d1-5792-a9c6-fb28a22979fe",
+      "name": "[id^=\"div-gpt-ad-\"]",
+      "selector": "[id^=\"div-gpt-ad-\"]",
+      "domains": [
+        "yellowbridge.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "8cbd4520-3d35-582d-baeb-26cffeb81df0",
+      "name": ".adsbygoogle",
+      "selector": ".adsbygoogle",
+      "domains": [
+        "yellowbridge.com"
       ],
       "isEnabled": true,
       "rank": 0,
@@ -33077,6 +33144,39 @@
       "selector": "#dekBudgetAd",
       "domains": [
         "livemint.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "5797e251-f1a6-5dbe-a1b1-082cd102f8d7",
+      "name": "#block-9",
+      "selector": "#block-9",
+      "domains": [
+        "livenewsof.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "f6a27fca-4637-5abf-933f-5381b7172e4d",
+      "name": ".adsbypubpower",
+      "selector": ".adsbypubpower",
+      "domains": [
+        "livenewsof.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "82229f03-25ad-5b1b-861e-d8db2b9539cb",
+      "name": ".blogsy-banner-widget__advertisements",
+      "selector": ".blogsy-banner-widget__advertisements",
+      "domains": [
+        "livenewsof.com"
       ],
       "isEnabled": true,
       "rank": 0,
@@ -42736,15 +42836,6 @@
       "note": ""
     },
     {
-      "id": "6cb4d6d7-1a05-5ffd-9af0-68865f6a7868",
-      "name": ".ad-placeholder:not(#detect, #detect_ad_empire, #filter_ads_by_classname, .adsbox)",
-      "selector": ".ad-placeholder:not(#detect, #detect_ad_empire, #filter_ads_by_classname, .adsbox)",
-      "domains": [],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
       "id": "ac4e1ddf-11eb-51e8-9acb-b157c752361c",
       "name": "#dclm_modal_screen",
       "selector": "#dclm_modal_screen",
@@ -44043,6 +44134,17 @@
       "id": "00ad6347-2516-5422-80c9-64992396aa47",
       "name": ".ae-banner",
       "selector": ".ae-banner",
+      "domains": [
+        "chip.de"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "cffd7520-a704-5dac-b4e1-d4c1447073d1",
+      "name": ".Hor-0",
+      "selector": ".Hor-0",
       "domains": [
         "chip.de"
       ],
@@ -49022,39 +49124,6 @@
       "selector": ".tooltip::after",
       "domains": [
         "cheatsquad.gg"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "5c0a2540-975f-581c-af62-2db4ab2d59ee",
-      "name": ".no-overlay",
-      "selector": ".no-overlay",
-      "domains": [
-        "work.ink"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "32c3c0ec-6530-55b6-8a5f-c40fe9a36d78",
-      "name": "div[id^=\"bsa-zone_\"]",
-      "selector": "div[id^=\"bsa-zone_\"]",
-      "domains": [
-        "work.ink"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "df821bb1-9237-5417-93cf-7258ff43c0c2",
-      "name": "ins.adsbygoogle",
-      "selector": "ins.adsbygoogle",
-      "domains": [
-        "work.ink"
       ],
       "isEnabled": true,
       "rank": 0,
@@ -55595,6 +55664,17 @@
       "note": ""
     },
     {
+      "id": "bf07604b-d176-552a-b6d5-9f258b697922",
+      "name": ".customiser-only-ads",
+      "selector": ".customiser-only-ads",
+      "domains": [
+        "talksport.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
       "id": "9bade729-9ac0-5d48-8c85-755a8add1078",
       "name": "#opalayer",
       "selector": "#opalayer",
@@ -57376,24 +57456,26 @@
       "note": ""
     },
     {
-      "id": "1832a8f3-3de0-5e58-802e-f41f5e291536",
+      "id": "bd71ec0b-e48a-58fb-b6bf-377aa75ac6e8",
       "name": "section[aria-label=\"Sponsored content\"]",
       "selector": "section[aria-label=\"Sponsored content\"]",
       "domains": [
         "vidbox.dev",
-        "vidbox.vc"
+        "vidbox.vc",
+        "vidbox.ac"
       ],
       "isEnabled": true,
       "rank": 0,
       "note": ""
     },
     {
-      "id": "9108c715-81c5-59a7-97cf-b0e63c4393a6",
+      "id": "fbae6e0d-7e80-597f-a4f8-e16d75751dbd",
       "name": "button[aria-label=\"Continue to player\"]",
       "selector": "button[aria-label=\"Continue to player\"]",
       "domains": [
         "vidbox.dev",
-        "vidbox.vc"
+        "vidbox.vc",
+        "vidbox.ac"
       ],
       "isEnabled": true,
       "rank": 0,
@@ -58013,6 +58095,17 @@
       "selector": ".ads",
       "domains": [
         "apps2app.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "d08ffd44-5f69-5af9-bea7-ee1beda4329e",
+      "name": "#sc-loading",
+      "selector": "#sc-loading",
+      "domains": [
+        "ilforumdeibrutti.is"
       ],
       "isEnabled": true,
       "rank": 0,
@@ -59145,6 +59238,41 @@
       "domains": [
         "sulasokvid.icu",
         "sulasok.mom"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "f0d3c2db-c8b6-5cbc-ad78-b6fe0ba2156c",
+      "name": ".home-banner",
+      "selector": ".home-banner",
+      "domains": [
+        "comix.li",
+        "comix.ws",
+        "comix.st"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "50163b58-17da-59f6-b642-60d83cb7bad0",
+      "name": "#uix_99_1",
+      "selector": "#uix_99_1",
+      "domains": [
+        "voembed.net"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "bfc6c92b-cf79-5c89-9d83-7cc6e64b356e",
+      "name": ".text-center.pb-e-lg-40.pb-3",
+      "selector": ".text-center.pb-e-lg-40.pb-3",
+      "domains": [
+        "javeve.tv"
       ],
       "isEnabled": true,
       "rank": 0,
@@ -61130,6 +61258,28 @@
       "note": ""
     },
     {
+      "id": "da35509b-4301-5213-b777-f9e5941c30c8",
+      "name": "[id^=\"adplus-display-\"]",
+      "selector": "[id^=\"adplus-display-\"]",
+      "domains": [
+        "work.ink"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "0d436115-62bc-5e4b-b9e2-5b2c494374c5",
+      "name": ".adplus-display",
+      "selector": ".adplus-display",
+      "domains": [
+        "work.ink"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
       "id": "0fa1918c-ec60-52b8-91e5-166304d9c5be",
       "name": "footer, .text-left, #link-view > [href], .box-main > [href]",
       "selector": "footer, .text-left, #link-view > [href], .box-main > [href]",
@@ -61234,6 +61384,24 @@
       "note": ""
     },
     {
+      "id": "e6d22da5-6626-512f-8e76-91a8a9ca1656",
+      "name": "html > :not(head):not(body)",
+      "selector": "html > :not(head):not(body)",
+      "domains": [
+        "intercelestial.com",
+        "pahe.plus",
+        "srnky.com",
+        "clksz.com",
+        "aii.sh",
+        "lnbzi.com",
+        "tpi.li",
+        "oii.la"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
       "id": "c2a14e2b-9167-5673-accb-d3702eda3dc7",
       "name": "a[href][target=\"_blank\"]",
       "selector": "a[href][target=\"_blank\"]",
@@ -61253,22 +61421,6 @@
       "id": "b346a6d1-87ab-551b-88aa-a261b03889be",
       "name": ".td-post-template-default.td-container, .banner-inner",
       "selector": ".td-post-template-default.td-container, .banner-inner",
-      "domains": [
-        "aii.sh",
-        "lnbzi.com",
-        "clksz.com",
-        "tpi.li",
-        "oii.la",
-        "srnky.com"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "b0f448bb-a5bf-5a3a-8d05-d7f567267947",
-      "name": "[style*=\"display: block !important;\"]:shadow([id])",
-      "selector": "[style*=\"display: block !important;\"]:shadow([id])",
       "domains": [
         "aii.sh",
         "lnbzi.com",

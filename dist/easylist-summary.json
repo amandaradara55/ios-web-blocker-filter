@@ -1,48 +1,48 @@
 {
-  "generatedAt": "2026-12-06T23:49:58+00:00",
+  "generatedAt": "2026-12-14T07:19:30+00:00",
   "lists": {
     "easylist": {
-      "inputRules": 81195,
-      "acceptedBlockRules": 50802,
+      "inputRules": 81194,
+      "acceptedBlockRules": 50774,
       "quarantinedBlockRules": 0,
-      "acceptedCosmeticRules": 23282,
+      "acceptedCosmeticRules": 23301,
       "duplicateRules": 4,
       "skipped": {
         "advanced_rule": 293,
-        "allowlist": 1092,
-        "unsupported_cosmetic_selector": 655,
-        "unsupported_domain_scope": 317,
-        "unsupported_modifier": 4527,
+        "allowlist": 1091,
+        "unsupported_cosmetic_selector": 659,
+        "unsupported_domain_scope": 323,
+        "unsupported_modifier": 4526,
         "unsupported_url_pattern": 214,
         "unsupported_webkit_regex_brace_quantifier": 9
       }
     },
     "easyprivacy": {
-      "inputRules": 56982,
-      "acceptedBlockRules": 54706,
+      "inputRules": 57065,
+      "acceptedBlockRules": 54780,
       "quarantinedBlockRules": 0,
       "acceptedCosmeticRules": 2,
       "duplicateRules": 6,
       "skipped": {
-        "advanced_rule": 39,
-        "allowlist": 862,
+        "advanced_rule": 45,
+        "allowlist": 863,
         "unsupported_cosmetic_selector": 5,
-        "unsupported_modifier": 972,
+        "unsupported_modifier": 974,
         "unsupported_url_pattern": 390
       }
     }
   },
   "totals": {
-    "acceptedBlockRules": 105508,
+    "acceptedBlockRules": 105554,
     "quarantinedBlockRules": 0,
-    "acceptedCosmeticRules": 23284,
+    "acceptedCosmeticRules": 23303,
     "duplicateRules": 10,
     "skipped": {
-      "advanced_rule": 332,
+      "advanced_rule": 338,
       "allowlist": 1954,
-      "unsupported_cosmetic_selector": 660,
-      "unsupported_domain_scope": 317,
-      "unsupported_modifier": 5499,
+      "unsupported_cosmetic_selector": 664,
+      "unsupported_domain_scope": 323,
+      "unsupported_modifier": 5500,
       "unsupported_url_pattern": 604,
       "unsupported_webkit_regex_brace_quantifier": 9
     }

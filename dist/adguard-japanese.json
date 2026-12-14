@@ -2,6 +2,30 @@
   "web-block-filter-version": "1.0",
   "block-rules": [
     {
+      "id": "1dd366c3-289d-5a52-b75f-1c3b55f91675",
+      "name": "lnkx.one",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "lnkx.one",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "de889473-d161-5d55-9e08-2c04afc9f8c6",
+      "name": "da.flvcdn.net",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "da.flvcdn.net",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "c20769af-7f4e-5aa7-a800-608f81c50a4a",
       "name": "promo-sp.com",
       "scope": "fqdn",
@@ -4944,6 +4968,39 @@
       "scope": "url",
       "matchKind": "regex",
       "pattern": "://apple\\-.*\\.cn/account_int/",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
+      "id": "e7d6fd8a-b4b8-5830-bf4b-c8c514b0a336",
+      "name": "kosei.hitorikoubou.com/assets/admax-result.js",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?kosei\\.hitorikoubou\\.com(?::[0-9]+)?/assets/admax\\-result\\.js",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
+      "id": "fbdd86a9-7b49-56a9-be60-1e73e6e87aa2",
+      "name": "kosei.hitorikoubou.com/assets/interstitial.js",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?kosei\\.hitorikoubou\\.com(?::[0-9]+)?/assets/interstitial\\.js",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
+      "id": "0fecb6e0-4ba0-532e-87e7-e27684e5cc7c",
+      "name": "hito.hitorikoubou.com/adstir.html",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?hito\\.hitorikoubou\\.com(?::[0-9]+)?/adstir\\.html",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -13667,6 +13724,15 @@
       "note": ""
     },
     {
+      "id": "fe00e000-24fe-5c86-9ef8-eaf399f1dd95",
+      "name": "#pmfz",
+      "selector": "#pmfz",
+      "domains": [],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
       "id": "e6e1d321-86db-5a8b-a066-1a60833666eb",
       "name": "#prtaglink",
       "selector": "#prtaglink",
@@ -15307,10 +15373,11 @@
       "note": ""
     },
     {
-      "id": "4400ca61-4d94-57d8-8322-451ff1f6d4da",
+      "id": "ec8dae40-e471-581a-8409-af80945f32ba",
       "name": ".ad",
       "selector": ".ad",
       "domains": [
+        "hitorikoubou.com",
         "chonborista.com",
         "tsuyatt.com",
         "bowlroll.net",
@@ -15709,6 +15776,111 @@
       "note": ""
     },
     {
+      "id": "4e0e7e4d-b824-5d65-8eb5-fd98858616b1",
+      "name": "#pc-footer-ad",
+      "selector": "#pc-footer-ad",
+      "domains": [
+        "kotaro269.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "24cbcbca-a7de-5b6f-82bd-98a338b33fa4",
+      "name": ".ad-box",
+      "selector": ".ad-box",
+      "domains": [
+        "eiga.com",
+        "kochinews.co.jp",
+        "libre-co.com",
+        "livedoor.com",
+        "living.jp",
+        "mobagate.net",
+        "news.infoseek.co.jp"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "f3a7f097-fb78-5d42-ad27-9da630e71ebc",
+      "name": "#adgate",
+      "selector": "#adgate",
+      "domains": [
+        "hito.hitorikoubou.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "607caf25-b50f-577e-b9ed-3a35a0f491b9",
+      "name": ".adrail",
+      "selector": ".adrail",
+      "domains": [
+        "raku.hitorikoubou.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "a37306fd-0aed-560b-ad56-9854ded35445",
+      "name": "div[style^=\"display: block; width: 100%; height: 100%; position: fixed;\"]",
+      "selector": "div[style^=\"display: block; width: 100%; height: 100%; position: fixed;\"]",
+      "domains": [
+        "nyahentai.one"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "3c571f91-22a2-5aad-8d68-14672fb69dc1",
+      "name": "a[href^=\"https://tr.adconnect-fcx.jp/ad/p/r\"]",
+      "selector": "a[href^=\"https://tr.adconnect-fcx.jp/ad/p/r\"]",
+      "domains": [
+        "as-web.jp"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "a230a050-d69f-5056-b17e-7b015570bf3d",
+      "name": ".mwd-phone-ad-advice",
+      "selector": ".mwd-phone-ad-advice",
+      "domains": [
+        "meiwakudenwa.jp"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "ff784802-7eef-54ce-b698-c68f8a30fb5b",
+      "name": ".azp-sales",
+      "selector": ".azp-sales",
+      "domains": [
+        "azupro-sokuho.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "af268d41-8622-54bb-9081-0734a0091c03",
+      "name": "#tspParryGameContainer",
+      "selector": "#tspParryGameContainer",
+      "domains": [
+        "automaton-media.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
       "id": "e055a0ba-a747-51b7-8171-7711f241a376",
       "name": ".fr-ad-placement",
       "selector": ".fr-ad-placement",
@@ -16061,9 +16233,9 @@
       "note": ""
     },
     {
-      "id": "7782cbb2-bd20-5f2d-9a6e-93624e31df77",
-      "name": "div[class$=\"_adContentItem\"]",
-      "selector": "div[class$=\"_adContentItem\"]",
+      "id": "27e37da5-cb82-596e-835e-b921b4067778",
+      "name": "div[class*=\"_adContentItem\"]",
+      "selector": "div[class*=\"_adContentItem\"]",
       "domains": [
         "famitsu.com"
       ],
@@ -16237,6 +16409,17 @@
       "note": ""
     },
     {
+      "id": "7872efe7-ffcc-5515-be4f-bacca1c6c8ff",
+      "name": ".reader-leaderboard",
+      "selector": ".reader-leaderboard",
+      "domains": [
+        "5ch.io"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
       "id": "d1ef8c86-bae4-5811-97c7-cab3dd4d2564",
       "name": ".board-ad",
       "selector": ".board-ad",
@@ -16320,6 +16503,28 @@
       "selector": "div[class^=\"InLead-\"]",
       "domains": [
         "dengekionline.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "f5145497-85b8-5933-8aad-866797ac3b7a",
+      "name": "a[data-track=\"popular_growth_click\"]",
+      "selector": "a[data-track=\"popular_growth_click\"]",
+      "domains": [
+        "socialxup.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "48907409-f337-5c2e-b856-f40b363ca994",
+      "name": "div[role=\"complementary\"] > div > div > div:not(.flex)",
+      "selector": "div[role=\"complementary\"] > div > div > div:not(.flex)",
+      "domains": [
+        "socialxup.com"
       ],
       "isEnabled": true,
       "rank": 0,
@@ -16458,11 +16663,11 @@
       "note": ""
     },
     {
-      "id": "5fd0ede5-9c4f-5dca-90ca-dc6a70c33284",
+      "id": "6e20c380-8306-5848-8469-958779482cea",
       "name": "#ipob",
       "selector": "#ipob",
       "domains": [
-        "syosetu.toys"
+        "syosetu.chat"
       ],
       "isEnabled": true,
       "rank": 0,
@@ -17585,17 +17790,6 @@
       "selector": "div[style=\"text-align:center;margin-bottom:10px;min-height:250px;\"]",
       "domains": [
         "deview.co.jp"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "5a6a4303-c51f-5611-beed-756f09a98f94",
-      "name": "div[class^=\"ArticleDetailBody_adContentItem\"]",
-      "selector": "div[class^=\"ArticleDetailBody_adContentItem\"]",
-      "domains": [
-        "famitsu.com"
       ],
       "isEnabled": true,
       "rank": 0,
@@ -26085,6 +26279,17 @@
       "note": ""
     },
     {
+      "id": "db2f6bc9-c173-5733-8602-e9dff520ecce",
+      "name": ".h-\\[150px\\].-translate-x-24.overflow-hidden",
+      "selector": ".h-\\[150px\\].-translate-x-24.overflow-hidden",
+      "domains": [
+        "dic.pixiv.net"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
       "id": "eb4991d5-5275-5d4d-bfaa-355a51fe834b",
       "name": ".h-\\[240px\\].screen3\\:h-\\[154px\\]",
       "selector": ".h-\\[240px\\].screen3\\:h-\\[154px\\]",
@@ -26758,9 +26963,9 @@
       "note": ""
     },
     {
-      "id": "79120ece-b819-5a96-8ef2-2ce875aa3b82",
-      "name": ".under-entry-content > div.widget_custom_html.widget_text",
-      "selector": ".under-entry-content > div.widget_custom_html.widget_text",
+      "id": "b271bf48-70a6-52cb-bdf2-c5c6e387e9dc",
+      "name": ".raddf-wrap",
+      "selector": ".raddf-wrap",
       "domains": [
         "yaruobook.com"
       ],
@@ -26769,9 +26974,9 @@
       "note": ""
     },
     {
-      "id": "298564f5-1ea4-5724-b6dd-9968a8a94bdc",
-      "name": "div[style=\"margin:0;padding:5px;font-size:12px;word-break: break-all;\"]",
-      "selector": "div[style=\"margin:0;padding:5px;font-size:12px;word-break: break-all;\"]",
+      "id": "c8c99996-75bc-5bd6-ad48-eedcf6574e14",
+      "name": ".widget_rakuama_latest_posts",
+      "selector": ".widget_rakuama_latest_posts",
       "domains": [
         "yaruobook.com"
       ],
@@ -36708,10 +36913,11 @@
       "note": ""
     },
     {
-      "id": "ed0e0812-385c-5f57-8007-7250cf996edc",
+      "id": "089ef2d7-7186-5d1f-8f4f-b46b6d1d8829",
       "name": ".adbox",
       "selector": ".adbox",
       "domains": [
+        "raku.hitorikoubou.com",
         "adminweb.jp",
         "howtonote.jp",
         "figure-times.com",
@@ -37350,17 +37556,6 @@
       "selector": ".s-flux-bottom",
       "domains": [
         "knb.ne.jp"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "238c3094-54af-5902-9237-3e98aea38f3d",
-      "name": ".adNm",
-      "selector": ".adNm",
-      "domains": [
-        "tv.yahoo.co.jp"
       ],
       "isEnabled": true,
       "rank": 0,
@@ -39103,9 +39298,9 @@
       "note": ""
     },
     {
-      "id": "598cdd23-2b60-504c-b54d-307753266380",
-      "name": "#sidebar-widget > div.pc_text:first-child",
-      "selector": "#sidebar-widget > div.pc_text:first-child",
+      "id": "7d3d649d-f64e-5240-a485-a8772115b999",
+      "name": ".article-footer > .widget-single-content-bottom a[href^=\"https://link.amazon\"]",
+      "selector": ".article-footer > .widget-single-content-bottom a[href^=\"https://link.amazon\"]",
       "domains": [
         "gadget2ch.com"
       ],
@@ -40427,11 +40622,11 @@
       "note": ""
     },
     {
-      "id": "d6780428-69b2-5a6b-9d97-af9c0dd20800",
+      "id": "02d955fe-f62a-5c92-9b5d-13491c70fdc1",
       "name": "div[style^=\"max-width:700px\"]",
       "selector": "div[style^=\"max-width:700px\"]",
       "domains": [
-        "jmanga.gripe"
+        "jmanga.global"
       ],
       "isEnabled": true,
       "rank": 0,
@@ -47385,6 +47580,28 @@
       "note": ""
     },
     {
+      "id": "33894c29-baa4-5e7b-bd78-8029ddcc3c54",
+      "name": "#TBP",
+      "selector": "#TBP",
+      "domains": [
+        "yahoo.co.jp"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "8e7c41a1-9238-508a-b27c-199b11c668f5",
+      "name": "div[data-rma-id=\"compositead\"]",
+      "selector": "div[data-rma-id=\"compositead\"]",
+      "domains": [
+        "yahoo.co.jp"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
       "id": "f96b1a36-658c-503b-9e57-960b19de5f10",
       "name": "#ad-new-ysp",
       "selector": "#ad-new-ysp",
@@ -51534,13 +51751,12 @@
       "note": ""
     },
     {
-      "id": "cd35172d-13a0-52d8-8b7b-c11263b573b0",
+      "id": "04a885fc-7187-57ad-8af8-e35c576874c9",
       "name": ".tablink",
       "selector": ".tablink",
       "domains": [
         "javfan.one",
-        "doujinantena.top",
-        "momon-ga.com"
+        "doujinantena.net"
       ],
       "isEnabled": true,
       "rank": 0,
@@ -52250,10 +52466,11 @@
       "note": ""
     },
     {
-      "id": "962f810f-5058-56bf-bcc7-3d1b7cba1ff6",
+      "id": "75248c13-df1f-5206-85f6-d10072e63178",
       "name": ".widget-single-content-middle",
       "selector": ".widget-single-content-middle",
       "domains": [
+        "405060pc.net",
         "reibuncnt.jp",
         "oni-oroshi.com",
         "romptn.com",
@@ -63756,28 +63973,6 @@
       "note": ""
     },
     {
-      "id": "627af781-d727-55bc-85e7-0ed225233412",
-      "name": ".ad-msq--sticky",
-      "selector": ".ad-msq--sticky",
-      "domains": [
-        "travel.co.jp"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "814c334d-16e5-5178-a4b9-15893dd9dd3a",
-      "name": ".billboard_wrap",
-      "selector": ".billboard_wrap",
-      "domains": [
-        "travel.co.jp"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
       "id": "e364bd20-1457-59d8-bb21-62af96268db5",
       "name": ".brain_banner",
       "selector": ".brain_banner",
@@ -72750,9 +72945,9 @@
       "note": ""
     },
     {
-      "id": "fa38a852-2619-5c81-bc15-720f31cfa455",
-      "name": ".power_item--PR",
-      "selector": ".power_item--PR",
+      "id": "cfe76d96-3499-5f0e-8dfc-9e3d86a6d8e8",
+      "name": "#geo-recommend-anchor",
+      "selector": "#geo-recommend-anchor",
       "domains": [
         "travel.co.jp"
       ],
@@ -72761,11 +72956,33 @@
       "note": ""
     },
     {
-      "id": "0b1e7ba2-e733-578d-b1c0-9fec88b5b3a3",
-      "name": ".pickup_item--PR",
-      "selector": ".pickup_item--PR",
+      "id": "99cb7f2e-cdf7-5334-a4e8-e9887e6adf57",
+      "name": ".lead.article_body_txt",
+      "selector": ".lead.article_body_txt",
       "domains": [
         "travel.co.jp"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "e8962f61-7edb-5cc6-8c58-7054a148580e",
+      "name": ".ad-incontent-manual",
+      "selector": ".ad-incontent-manual",
+      "domains": [
+        "gori.me"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "3dc27496-7fb3-5139-a1f6-8aed7755486c",
+      "name": ".gm-rkx",
+      "selector": ".gm-rkx",
+      "domains": [
+        "gori.me"
       ],
       "isEnabled": true,
       "rank": 0,
@@ -88491,6 +88708,17 @@
       "selector": ".rsttop-ad",
       "domains": [
         "s.tabelog.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "b66a9dbb-ec9c-5cea-8a58-7d2b9cc8dfbe",
+      "name": "#newAd_300x250",
+      "selector": "#newAd_300x250",
+      "domains": [
+        "bbspink.com"
       ],
       "isEnabled": true,
       "rank": 0,

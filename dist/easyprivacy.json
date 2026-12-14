@@ -5248,6 +5248,18 @@
       "literalOperator": "contains"
     },
     {
+      "id": "de852b1a-df8d-5a62-9c5d-64b88ddfeeed",
+      "name": "/baker?dtstmp=",
+      "scope": "url",
+      "matchKind": "literal",
+      "pattern": "/baker?dtstmp=",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "contains"
+    },
+    {
       "id": "1d653806-10f5-5c7b-a6f6-dfd20fe2339b",
       "name": "/banalytics.js",
       "scope": "url",
@@ -18062,6 +18074,17 @@
       "literalOperator": "contains"
     },
     {
+      "id": "1ee6c5e2-b626-595e-8510-e5bff7ea4383",
+      "name": "/metric/collector|",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "/metric/collector$",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
       "id": "60bed2dd-e7a5-5caa-9aad-302237543f86",
       "name": "/metrica/sp.js",
       "scope": "url",
@@ -24278,23 +24301,11 @@
       "literalOperator": "contains"
     },
     {
-      "id": "2a0a6cae-5004-571a-a5fc-60dfbc865806",
-      "name": "/script.outbound-links.pageview-props.js",
+      "id": "5709c121-0692-5c8e-b8dc-2d7923a70d3a",
+      "name": "/script.outbound-links.pageview-props.",
       "scope": "url",
       "matchKind": "literal",
-      "pattern": "/script.outbound-links.pageview-props.js",
-      "isEnabled": true,
-      "rank": 0,
-      "action": "block",
-      "note": "",
-      "literalOperator": "contains"
-    },
-    {
-      "id": "84cd3e1c-fb21-5235-bd04-353dcb0487b3",
-      "name": "/script.outbound-links.pageview-props.revenue.js",
-      "scope": "url",
-      "matchKind": "literal",
-      "pattern": "/script.outbound-links.pageview-props.revenue.js",
+      "pattern": "/script.outbound-links.pageview-props.",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -25279,6 +25290,18 @@
       "scope": "url",
       "matchKind": "literal",
       "pattern": "/shreddit/perfMetrics",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "contains"
+    },
+    {
+      "id": "9aaaef0c-5eb8-5158-a012-fa0c3526e92c",
+      "name": "/sig/1?domain=",
+      "scope": "url",
+      "matchKind": "literal",
+      "pattern": "/sig/1?domain=",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -41820,6 +41843,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "12aaf157-54ab-5792-94af-7e3c102039b5",
+      "name": "resjscdn.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "resjscdn.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "21816793-945a-5a75-9aae-2c57086b7637",
       "name": "rezync.com",
       "scope": "fqdn",
@@ -44052,18 +44087,6 @@
       "literalOperator": "exact"
     },
     {
-      "id": "ed52d5d7-f972-5b29-9f1a-cc975cfb7694",
-      "name": "ablyft.com",
-      "scope": "fqdn",
-      "matchKind": "literal",
-      "pattern": "ablyft.com",
-      "isEnabled": true,
-      "rank": 0,
-      "action": "block",
-      "note": "",
-      "literalOperator": "exact"
-    },
-    {
       "id": "9dc8ddd9-6624-5fda-b320-912e132fde0a",
       "name": "abmr.net",
       "scope": "fqdn",
@@ -44393,6 +44416,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "adelixir.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "b31b06e1-0d42-5828-b207-cc1aa99263a2",
+      "name": "adeptmind.ai",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "adeptmind.ai",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -45917,18 +45952,6 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "apolloprogram.io",
-      "isEnabled": true,
-      "rank": 0,
-      "action": "block",
-      "note": "",
-      "literalOperator": "exact"
-    },
-    {
-      "id": "4b593a74-b71a-56cc-95ea-b1d104c7d5cb",
-      "name": "app.dub.co",
-      "scope": "fqdn",
-      "matchKind": "literal",
-      "pattern": "app.dub.co",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -67582,18 +67605,6 @@
       "literalOperator": "exact"
     },
     {
-      "id": "a1ae3960-1c75-5b6a-9e2c-02fffcd33fcb",
-      "name": "sojern.com",
-      "scope": "fqdn",
-      "matchKind": "literal",
-      "pattern": "sojern.com",
-      "isEnabled": true,
-      "rank": 0,
-      "action": "block",
-      "note": "",
-      "literalOperator": "exact"
-    },
-    {
       "id": "87663734-754b-5fae-bf99-d9e7d3b974d9",
       "name": "soko.ai",
       "scope": "fqdn",
@@ -67803,18 +67814,6 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "splyt.com",
-      "isEnabled": true,
-      "rank": 0,
-      "action": "block",
-      "note": "",
-      "literalOperator": "exact"
-    },
-    {
-      "id": "3760d572-c9d3-5d63-8a15-7b6b2a3d1922",
-      "name": "sponsored.com",
-      "scope": "fqdn",
-      "matchKind": "literal",
-      "pattern": "sponsored.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -76833,6 +76832,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "489edca5-1ef4-5798-85a9-49db8325feca",
+      "name": "artistdid.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "artistdid.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "03ab35b5-6db3-55a2-a8c5-4e59a2e903f0",
       "name": "arubahello.com",
       "scope": "fqdn",
@@ -77373,6 +77384,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "6c5baa91-a8f0-55ee-8c34-4369444bea5a",
+      "name": "banalennui.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "banalennui.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "ee902e67-0a45-5f12-b222-43552e2f4d8d",
       "name": "bananabarrel.com",
       "scope": "fqdn",
@@ -77510,6 +77533,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "baseboosters.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "6d299557-401d-5847-b1bb-fa8682bf3e3c",
+      "name": "basicmeet.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "basicmeet.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -77709,6 +77744,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "2aa93a58-2a86-53c8-84d5-f4643d77e16a",
+      "name": "beepmess.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "beepmess.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "2deb0b3e-9bb2-5861-ad82-d986e76113c0",
       "name": "beewhispering.com",
       "scope": "fqdn",
@@ -77726,6 +77773,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "beginnerpancake.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "d3f9c4dc-1396-5298-820b-c65c334a8e18",
+      "name": "begoniaflora.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "begoniaflora.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -77870,6 +77929,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "bestshoesboot.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "83c09f24-ef5d-557c-9621-e91152ac5ccc",
+      "name": "bestspoil.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "bestspoil.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -78050,6 +78121,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "bikeexerciser.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "1b5aa558-0276-5547-8715-3608e06b9d84",
+      "name": "bikeparade.net",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "bikeparade.net",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -78705,6 +78788,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "ce1a86ed-3942-5daf-8ca8-195a6e3c6d4b",
+      "name": "bookbless.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "bookbless.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "93b7b58e-3ede-5ab5-8be5-f3d85089011a",
       "name": "bookroadtest.com",
       "scope": "fqdn",
@@ -79190,6 +79285,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "brunchforher.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "ddcad9b0-6e04-5cea-affb-8bd59a0ca716",
+      "name": "brushedpoly.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "brushedpoly.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -82617,6 +82724,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "e0f6c5ed-5c16-50fb-aa35-7b183de7d0e9",
+      "name": "customizejackets.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "customizejackets.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "7c010340-4547-5fbd-9ba8-0859e227f437",
       "name": "cutecalculator.com",
       "scope": "fqdn",
@@ -82634,6 +82753,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "cutechin.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "62de04f2-e0ac-50e5-b68f-11cedc01bc64",
+      "name": "cutopals.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "cutopals.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -83961,6 +84092,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "c4d8a596-3536-56e3-8850-8e74c4c0dadf",
+      "name": "dramajib.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "dramajib.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "df9e96fb-eadb-5c43-85c5-982de04ed1da",
       "name": "dramaticdirection.com",
       "scope": "fqdn",
@@ -85257,6 +85400,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "53f5069b-3978-5a10-9f55-4457b7cb22fb",
+      "name": "expertfang.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "expertfang.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "1f490b8c-9de8-5155-abbe-d314f013bec0",
       "name": "exportdialog.com",
       "scope": "fqdn",
@@ -85713,6 +85868,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "6b38da06-7fd8-5e61-be21-c858f6d918fb",
+      "name": "fastertrain.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "fastertrain.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "f495f496-d7db-5085-a37f-234411f24848",
       "name": "fastwebtrends.com",
       "scope": "fqdn",
@@ -85946,6 +86113,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "fencesync.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "0ffc7668-915e-5c28-8cdc-1a10a7945c93",
+      "name": "feralfop.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "feralfop.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -86222,6 +86401,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "fishersfinds.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "b2229aa5-daee-51a6-a6ac-af6e823630ea",
+      "name": "fishingheart.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "fishingheart.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -86721,6 +86912,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "07ba5f7c-0542-58ba-8e5a-a0d55ddecd36",
+      "name": "focalvocabulary.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "focalvocabulary.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "9b605296-71a5-5d80-8f2c-e5c623696c7d",
       "name": "focusfitwear.com",
       "scope": "fqdn",
@@ -86822,6 +87025,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "footballmedal.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "e8a26885-8b30-5e15-aef1-8325c6002b18",
+      "name": "fopkit.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "fopkit.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -87909,6 +88124,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "adc6e4b5-1f91-5d7e-b8c0-14921119143b",
+      "name": "globeaqua.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "globeaqua.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "9c15f694-2a36-50aa-b956-41be73dbec8c",
       "name": "gloomyseason.com",
       "scope": "fqdn",
@@ -88346,6 +88573,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "gripcorn.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "728de49f-3a7e-5815-aa0b-73b19f806028",
+      "name": "gritrig.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "gritrig.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -88886,6 +89125,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "headbandeau.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "461af85a-073d-5c95-a33f-a90f50b59ae4",
+      "name": "headfresher.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "headfresher.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -89505,6 +89756,30 @@
       "literalOperator": "exact"
     },
     {
+      "id": "e8bf0c4d-6d08-5503-ac7f-f53d09a9ef62",
+      "name": "hotelcloset.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "hotelcloset.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "51adda84-58fe-5457-989c-e85ec2939c52",
+      "name": "houseahoy.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "houseahoy.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "5ff7262a-cd79-5e88-8cdb-a40a802b17e2",
       "name": "housewheels.com",
       "scope": "fqdn",
@@ -89762,6 +90037,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "idsmodules.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "d5618355-a862-5d3c-a76a-d83767ebec37",
+      "name": "iguanaowners.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "iguanaowners.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -91161,6 +91448,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "6753f413-88f9-535d-98dd-bf75467f14d3",
+      "name": "landsizes.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "landsizes.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "0393538a-3fcf-56c3-aea5-ea2d21c3d4aa",
       "name": "landsuites.com",
       "scope": "fqdn",
@@ -91341,6 +91640,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "ed527b06-9b5d-50ff-b7fa-b1f6376a3307",
+      "name": "leadlatte.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "leadlatte.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "7c3ba662-2f61-5881-9201-6457110ffc0e",
       "name": "leafpilot.com",
       "scope": "fqdn",
@@ -91413,6 +91724,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "68858c70-b81e-5706-b2ed-34f2ff5955ff",
+      "name": "letsruminate.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "letsruminate.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "7a7f24b5-42be-5d3a-b14f-db0ebf6acacf",
       "name": "libraryfacts.com",
       "scope": "fqdn",
@@ -91466,6 +91789,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "liftedknowledge.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "a9fdef2b-55c3-5310-bb22-80adda0bc5af",
+      "name": "lighteatery.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "lighteatery.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -91562,6 +91897,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "limitowl.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "e236a656-c19b-588f-8098-1930439e4cf1",
+      "name": "limotrolley.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "limotrolley.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -92486,6 +92833,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "mapcommand.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "0905de3f-3cba-54ac-aaa8-c54297aa06f9",
+      "name": "maptensor.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "maptensor.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -93597,6 +93956,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "07de5ded-898d-5963-b021-498dc3113e8f",
+      "name": "moonfeeling.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "moonfeeling.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "d0cd414a-6f26-5391-abb0-2f6ac4998801",
       "name": "moorshoes.com",
       "scope": "fqdn",
@@ -94653,6 +95024,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "5e495098-300a-54e9-8cc5-711ad3fddf5a",
+      "name": "notoneline.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "notoneline.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "617ae9a4-c83f-5a19-a9d9-04d582852723",
       "name": "notrealcat.com",
       "scope": "fqdn",
@@ -95205,6 +95588,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "e34e0534-55d8-552e-94b0-2c247f99aad1",
+      "name": "opalcut.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "opalcut.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "7fcb7112-a1da-52b7-9bc0-fd6311ddb67d",
       "name": "opalquill.com",
       "scope": "fqdn",
@@ -95390,6 +95785,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "ourblogthing.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "d362f38b-93cc-5b34-872b-e5b965b1f123",
+      "name": "oursustainable.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "oursustainable.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -95726,6 +96133,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "papamug.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "02a4da21-a799-57b9-af95-5894efc7d1ed",
+      "name": "paperjig.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "paperjig.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -96189,6 +96608,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "edf9d120-1867-5966-b335-67e7f65ef258",
+      "name": "pingiris.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "pingiris.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "5a2b6269-a98a-56ed-8cd8-f35e668ec641",
       "name": "pingprove.com",
       "scope": "fqdn",
@@ -96230,6 +96661,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "pipadvance.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "62bc21bd-9a92-55f5-b6b9-2face8905a81",
+      "name": "pipeopal.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "pipeopal.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -96513,11 +96956,35 @@
       "literalOperator": "exact"
     },
     {
+      "id": "489a7ade-e41a-511a-a3cc-e7f8ad736ed1",
+      "name": "plazabots.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "plazabots.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "5e326632-7226-5f7a-9f3a-ef9e033c751d",
       "name": "pleasantpump.com",
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "pleasantpump.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "be7268fd-41db-5702-a4e7-acaa659e80ff",
+      "name": "plotbest.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "plotbest.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -96614,6 +97081,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "podname.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "99a6de05-4c24-5789-b05b-07f6155f4ac5",
+      "name": "podstudioapp.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "podstudioapp.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -97581,6 +98060,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "d901b703-0eeb-5065-83c1-f8d5696f39e3",
+      "name": "punabuse.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "punabuse.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "845bc4cf-79fe-5973-970f-3f0dcf0457fe",
       "name": "puncherr.com",
       "scope": "fqdn",
@@ -97682,6 +98173,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "quadquality.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "ae394b88-9842-54d0-b598-341ed7d43b3d",
+      "name": "quantifygolf.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "quantifygolf.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -98282,6 +98785,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "readourminds.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "ce98b03b-542a-55dc-860f-06f5f354cfa2",
+      "name": "readthisweb.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "readthisweb.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -99770,6 +100285,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "sagetrack.net",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "876f8355-d414-5af3-8d7d-0dd5f28c108e",
+      "name": "saintlytones.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "saintlytones.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -101397,6 +101924,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "9c58aae7-0755-534a-acd5-98bc1206811e",
+      "name": "sigmawizard.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "sigmawizard.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "bdedc959-6ee0-5031-bc9e-b4df5bb402bc",
       "name": "signalartists.com",
       "scope": "fqdn",
@@ -102729,6 +103268,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "a20bbf94-778c-52d3-afa8-3aadcf196d83",
+      "name": "souptasting.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "souptasting.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "3d7a14ff-e815-50c3-8e1a-78adbe09d938",
       "name": "sourcecodeapp.com",
       "scope": "fqdn",
@@ -103017,6 +103568,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "bc28f538-84a0-5bd8-b31f-8b73ff193f4b",
+      "name": "spiredevelop.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "spiredevelop.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "1b797be9-79e5-50b0-a964-2103d6b3de05",
       "name": "spitefulriver.com",
       "scope": "fqdn",
@@ -103106,6 +103669,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "spoonballoon.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "70035616-0b43-518a-8ba5-6a2425fff9c7",
+      "name": "spoonfulzine.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "spoonfulzine.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -106814,6 +107389,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "truejasmine.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "47324921-ad5d-537a-9e40-066a4082edf7",
+      "name": "truescuba.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "truescuba.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -123048,6 +123635,18 @@
       "note": ""
     },
     {
+      "id": "60b6aee3-ddb3-570c-bc72-ccf377389185",
+      "name": "ai-sentiment.foundryco.app",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "ai-sentiment.foundryco.app",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "ca4fbf63-7850-5b35-b7e7-ebedf04abcbb",
       "name": "aim-tag.hcn.health",
       "scope": "fqdn",
@@ -126074,6 +126673,17 @@
       "note": ""
     },
     {
+      "id": "15f3338c-9d25-54bb-9479-cc7c001acdfd",
+      "name": "api.growi.io/api/v1/visits",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?api\\.growi\\.io(?::[0-9]+)?/api/v1/visits",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
       "id": "82d1bbfa-5cf2-579c-b127-216ccc147fe7",
       "name": "api.helloextend.com/mintsight",
       "scope": "url",
@@ -126239,6 +126849,18 @@
       "rank": 0,
       "action": "block",
       "note": ""
+    },
+    {
+      "id": "0e8760c8-ebcc-5f0d-842f-fb051ba12de3",
+      "name": "api.trackship.shipengine.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "api.trackship.shipengine.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
     },
     {
       "id": "1d1a3f10-e0ae-50bc-8ac1-2b4bffc0eda3",
@@ -129902,6 +130524,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "click.appinthestore.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "101257a2-6d8f-5a74-943f-b7a37823b0e9",
+      "name": "click.linkadx.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "click.linkadx.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -135843,6 +136477,17 @@
       "note": ""
     },
     {
+      "id": "47de3cab-45ed-56ed-92c4-679704a49987",
+      "name": "futureplc.engineering/v1/get-user-campaigns",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?futureplc\\.engineering(?::[0-9]+)?/v1/get\\-user\\-campaigns",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
       "id": "168c7a31-123e-5132-a7de-d788241f239c",
       "name": "fvalid.appsflyersdk.com",
       "scope": "fqdn",
@@ -136523,6 +137168,17 @@
       "scope": "url",
       "matchKind": "regex",
       "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?gleam\\.io(?::[0-9]+)?/seen\\?",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
+      "id": "6e239be0-6025-5d4f-b69f-8b347bb2820c",
+      "name": "global.ketchcdn.com/web/v2/log?",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?global\\.ketchcdn\\.com(?::[0-9]+)?/web/v2/log\\?",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -138635,6 +139291,18 @@
       "note": ""
     },
     {
+      "id": "1eeada59-35d3-5e63-a364-996810eb918b",
+      "name": "js.px-cloud.net",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "js.px-cloud.net",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "f3cff318-0d31-5813-a510-6604e8819206",
       "name": "js.verisoul.ai",
       "scope": "fqdn",
@@ -139765,6 +140433,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "log-pq.shopfully.cloud",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "dc30a106-ca9c-5ac9-b4da-200edb4f48ba",
+      "name": "log.ablyft.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "log.ablyft.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -143846,6 +144526,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "e3b209e6-a137-5330-8356-ecb24a034649",
+      "name": "pixel.blokid.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "pixel.blokid.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "4e5a72e2-12b9-5647-8e32-313e29a8d9b2",
       "name": "pixel.byspotify.com",
       "scope": "fqdn",
@@ -147159,6 +147851,17 @@
       "literalOperator": "exact"
     },
     {
+      "id": "3df9b619-fcb3-5ee1-b39e-ad6e819c5176",
+      "name": "search-api.fie.future.net.uk/send_metrics",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?search\\-api\\.fie\\.future\\.net\\.uk(?::[0-9]+)?/send_metrics",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
       "id": "3a870d78-a70e-5f27-a203-fc77d790f75c",
       "name": "searchcompletion.com/BannerHandler.ashx",
       "scope": "url",
@@ -147294,6 +147997,18 @@
       "rank": 0,
       "action": "block",
       "note": ""
+    },
+    {
+      "id": "b89ec8ba-cc2f-5d6d-8011-0178348b41c5",
+      "name": "server.fuse.analytics-engine.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "server.fuse.analytics-engine.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
     },
     {
       "id": "8583b130-cbe3-5b7d-88b3-d1c659a83864",
@@ -148763,6 +149478,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "stats.esecured.net",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "2f935189-22a6-524a-b4bd-19dd3cbc51fd",
+      "name": "stats.ext.v35.us",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "stats.ext.v35.us",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -151211,6 +151938,17 @@
       "literalOperator": "exact"
     },
     {
+      "id": "ca0e7ca9-ef52-5cac-ab73-f06e33d1d829",
+      "name": "tgalileo.com/collect",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?tgalileo\\.com(?::[0-9]+)?/collect",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
       "id": "6e959371-d56e-5665-89b0-0ee7463e8cdb",
       "name": "the-group.net/aether/",
       "scope": "url",
@@ -151898,6 +152636,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "track.atgstores.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "e3f65e83-18e9-5c05-b590-022e4e7079bd",
+      "name": "track.aws.vaudit.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "track.aws.vaudit.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -154310,6 +155060,18 @@
       "note": ""
     },
     {
+      "id": "232d22cb-4fd4-5823-8e9d-ff15699d378d",
+      "name": "uhoh.etke.cc",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "uhoh.etke.cc",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "e97b9283-210d-5276-a459-69a281857224",
       "name": "uid.mediacorp.sg",
       "scope": "fqdn",
@@ -155589,6 +156351,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "webservices.websitepros.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "5f731f01-bb5d-556b-80d6-d7d90385ccb7",
+      "name": "webstats.ghostbuster.ai",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "webstats.ghostbuster.ai",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -166747,6 +167521,18 @@
       "note": ""
     },
     {
+      "id": "a71de4d7-7c64-51ea-b838-cb8d444d7952",
+      "name": "dm.slim01.jp",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "dm.slim01.jp",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "90479452-161f-5646-be88-24bdd6f87316",
       "name": "docomo.ne.jp/scripts/retargeting/retargeting.js",
       "scope": "url",
@@ -170370,6 +171156,17 @@
       "scope": "url",
       "matchKind": "regex",
       "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?open\\.ua(?::[0-9]+)?/stat/",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
+      "id": "b35cf196-f002-5f2e-8466-4bf55e3bf7d4",
+      "name": "pay.yandex.ru/web/cl/click",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?pay\\.yandex\\.ru(?::[0-9]+)?/web/cl/click",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -176717,17 +177514,6 @@
       "note": ""
     },
     {
-      "id": "c3cb0703-4eb9-5f0f-9502-f76f15ef5dc8",
-      "name": "character.ai/scripts/googlefc-config.js",
-      "scope": "url",
-      "matchKind": "regex",
-      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?character\\.ai(?::[0-9]+)?/scripts/googlefc\\-config\\.js",
-      "isEnabled": true,
-      "rank": 0,
-      "action": "block",
-      "note": ""
-    },
-    {
       "id": "2edc4cad-c8af-5b1a-9c3e-1f0f5d5775ce",
       "name": "chartkidmatt.com/nectar_analytics",
       "scope": "url",
@@ -178723,6 +179509,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "7e08a264-3222-5b0f-8c4d-27fdee992054",
+      "name": "dd.vinted.lt",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "dd.vinted.lt",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "dc81c0a7-c828-5f28-9de8-f7e604a9ef1d",
       "name": "ddome-tag.blablacar.com",
       "scope": "fqdn",
@@ -179354,6 +180152,18 @@
       "rank": 0,
       "action": "block",
       "note": ""
+    },
+    {
+      "id": "a665928e-cca9-5c31-9d60-26dcf1ae6389",
+      "name": "dwt.soundcloud.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "dwt.soundcloud.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
     },
     {
       "id": "d00f7cb9-9d47-5a31-a1ac-e5b702dd5c44",
@@ -183941,6 +184751,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "2357938f-3aa4-580a-8934-a7f3400823de",
+      "name": "k7v3q2.vinted.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "k7v3q2.vinted.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "d9484f73-5188-5837-8146-7f446bd09bc6",
       "name": "kaggle.com/api/i/diagnostics.MetricsService",
       "scope": "url",
@@ -184877,6 +185699,18 @@
       "note": ""
     },
     {
+      "id": "109c8bb6-c8e8-5d6b-99e7-54a8e59dd942",
+      "name": "logs-ingress.svc.vinted.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "logs-ingress.svc.vinted.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "a898e4de-a68f-5553-a28f-0a4b97c573c1",
       "name": "logs.hotstar.com",
       "scope": "fqdn",
@@ -185704,6 +186538,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "be326b67-be15-5c28-9b40-949cc9c03ab5",
+      "name": "metrics-ingress-web.svc.vinted.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "metrics-ingress-web.svc.vinted.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "b63a66ee-bd3a-5382-8ec9-25297eb87b5b",
       "name": "metrics.audius.co",
       "scope": "fqdn",
@@ -185889,6 +186735,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "metrics.th.gl",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "b96766c1-ec5f-5226-9f21-dc38f6ccee02",
+      "name": "metrics.vinted.lt",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "metrics.vinted.lt",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -192084,6 +192942,17 @@
       "action": "block",
       "note": "",
       "literalOperator": "exact"
+    },
+    {
+      "id": "5bb7d6b4-eb39-5568-bc06-84133e29886a",
+      "name": "static-assets.vinted.com/datadome/",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?static\\-assets\\.vinted\\.com(?::[0-9]+)?/datadome/",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
     },
     {
       "id": "4a46d972-fecc-56cc-81c4-487553401fe8",
@@ -643406,6 +644275,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "stat.mtv3.fi",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "e8ec4b30-7701-57bf-9085-877d922c1b6d",
+      "name": "stats.eprice.fi",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "stats.eprice.fi",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
