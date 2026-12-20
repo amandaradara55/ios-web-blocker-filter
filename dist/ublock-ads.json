@@ -3061,6 +3061,17 @@
       "note": ""
     },
     {
+      "id": "d2f62f56-26a1-5fb3-9e55-acfa7100fb97",
+      "name": "/js/california/dist/adShieldEdgeCacheABExp.ts.*.js",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "/js/california/dist/adShieldEdgeCacheABExp\\.ts\\..*\\.js",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
       "id": "9095b408-1ca0-567a-b530-698603768e9a",
       "name": "doo.lat/public/overroll_gasparin.js",
       "scope": "url",
@@ -4741,6 +4752,17 @@
       "action": "block",
       "note": "",
       "literalOperator": "contains"
+    },
+    {
+      "id": "dbf28d3a-630e-5739-ae98-1d7d67134f54",
+      "name": "samfw.com/js/script.js",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?samfw\\.com(?::[0-9]+)?/js/script\\.js",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
     },
     {
       "id": "0244c6ef-17e5-5651-a327-733116c3e8e4",
@@ -9660,6 +9682,17 @@
       "note": ""
     },
     {
+      "id": "86e4487b-ea2d-5dc4-b295-776c469dab4d",
+      "name": "ilforumdeibrutti.is/js/fdb-ui.js",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?ilforumdeibrutti\\.is(?::[0-9]+)?/js/fdb\\-ui\\.js",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
       "id": "a1dfad75-ad55-53a6-972b-751b9b0ea979",
       "name": "abs.twimg.com/responsive-web/client-web/loader.HomeTimelineAdblockNotice",
       "scope": "url",
@@ -10858,6 +10891,52 @@
       "literalOperator": "exact"
     },
     {
+      "id": "3d52c12f-fb52-5a3e-b57e-b59d83ad7bcb",
+      "name": "tools.realgm.com/catch_rp.js",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?tools\\.realgm\\.com(?::[0-9]+)?/catch_rp\\.js",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
+      "id": "54577a04-ee0e-5c27-b3b5-48819473bab2",
+      "name": "spicybox-generations.b-cdn.net",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "spicybox-generations.b-cdn.net",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "a38669ff-a5d7-5bac-b4be-84cdd42dcca5",
+      "name": "rizlcumc.de",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "rizlcumc.de",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "2427d41e-8227-5bb3-a6d4-dfd1f6c29336",
+      "name": "myandroid.org/newjs/afi.js",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?myandroid\\.org(?::[0-9]+)?/newjs/afi\\.js",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
       "id": "84a5527e-c867-512c-a3eb-273724daf14b",
       "name": "rdrclk.com",
       "scope": "fqdn",
@@ -11831,6 +11910,17 @@
       "literalOperator": "exact"
     },
     {
+      "id": "cc0ad21e-c69c-57d6-907c-b5d734fb9bec",
+      "name": "aii.sh/webroot/cloud_theme/img/downloadbaner.png",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?aii\\.sh(?::[0-9]+)?/webroot/cloud_theme/img/downloadbaner\\.png",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
       "id": "74118c69-0d00-5d6b-aed1-a5434785d3b1",
       "name": "antiadblockcore.org",
       "scope": "fqdn",
@@ -11841,17 +11931,6 @@
       "action": "block",
       "note": "",
       "literalOperator": "exact"
-    },
-    {
-      "id": "cc0ad21e-c69c-57d6-907c-b5d734fb9bec",
-      "name": "aii.sh/webroot/cloud_theme/img/downloadbaner.png",
-      "scope": "url",
-      "matchKind": "regex",
-      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?aii\\.sh(?::[0-9]+)?/webroot/cloud_theme/img/downloadbaner\\.png",
-      "isEnabled": true,
-      "rank": 0,
-      "action": "block",
-      "note": ""
     }
   ],
   "cosmetic-rules": [
@@ -43190,17 +43269,6 @@
       "note": ""
     },
     {
-      "id": "ca7de9f5-90f8-5b36-970a-587e6094ff1f",
-      "name": "div[class*=-ad]",
-      "selector": "div[class*=-ad]",
-      "domains": [
-        "apkcombo.com"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
       "id": "d50c4ca2-d9ad-5ef5-9c66-87e02df8dcad",
       "name": ".ad-content:not(:empty)",
       "selector": ".ad-content:not(:empty)",
@@ -59279,6 +59347,105 @@
       "note": ""
     },
     {
+      "id": "096567bd-9dd3-58a2-9ce7-9a2dc9db8d7b",
+      "name": "[data-shb=\"1\"]",
+      "selector": "[data-shb=\"1\"]",
+      "domains": [
+        "yomi.to"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "d7c898e7-f48f-5b5e-ad6a-139134152908",
+      "name": "iframe[id^=\"__clb-spot_\"]",
+      "selector": "iframe[id^=\"__clb-spot_\"]",
+      "domains": [
+        "simpcity.cr"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "cafac0c0-485f-57d9-b24c-0dce1a79249c",
+      "name": "div[style^=\"bottom: 0px; left: 0px; position: fixed; width:\"][style*=\"z-index: \"]",
+      "selector": "div[style^=\"bottom: 0px; left: 0px; position: fixed; width:\"][style*=\"z-index: \"]",
+      "domains": [
+        "express.co.uk"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "823e9b15-82f8-5f82-9d4c-3b1b17c6b076",
+      "name": "div.realgm-recirc:nth-of-type(7)",
+      "selector": "div.realgm-recirc:nth-of-type(7)",
+      "domains": [
+        "basketball.realgm.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "effc5b3f-b91b-5631-b574-10fdeacf5d4d",
+      "name": ".desktop-ad",
+      "selector": ".desktop-ad",
+      "domains": [
+        "procyclingstats.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "e2440f61-7f19-51ba-be56-5829a3732a09",
+      "name": ".xpop",
+      "selector": ".xpop",
+      "domains": [
+        "lewdsteam.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "6bb7e461-d30d-51f5-9cd9-77b3ab85f079",
+      "name": "#vs-floating-ad, .is-ad-loading",
+      "selector": "#vs-floating-ad, .is-ad-loading",
+      "domains": [
+        "lewdsteam.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "b482553a-4179-5476-8953-cd719efed972",
+      "name": "[href^=\"https://join.hentaisex3d.com\"]",
+      "selector": "[href^=\"https://join.hentaisex3d.com\"]",
+      "domains": [
+        "lewdsteam.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "893994f7-9646-533b-9040-12907f42a029",
+      "name": ".placement-card",
+      "selector": ".placement-card",
+      "domains": [
+        "freecode.sh"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
       "id": "9cdd154b-7a88-5d05-9932-5c910edbd55c",
       "name": ".fluidprimary, #go_d, .adb_detected > h2",
       "selector": ".fluidprimary, #go_d, .adb_detected > h2",
@@ -61280,17 +61447,6 @@
       "note": ""
     },
     {
-      "id": "0fa1918c-ec60-52b8-91e5-166304d9c5be",
-      "name": "footer, .text-left, #link-view > [href], .box-main > [href]",
-      "selector": "footer, .text-left, #link-view > [href], .box-main > [href]",
-      "domains": [
-        "pahe.plus"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
       "id": "253e65a4-4170-5289-8d42-7c2ecc829703",
       "name": "[href*=\".js\"]",
       "selector": "[href*=\".js\"]",
@@ -61307,95 +61463,6 @@
       "selector": "a[target=\"_blank\"][style*=\"position\"][rel]",
       "domains": [
         "intercelestial.com"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "b02f3a95-2632-5331-b8e6-c9620d56406a",
-      "name": ".right-sidebar.penci_sidebar.container,.penci-home-popular-posts.container,p,ul,li,[href*=\"s0-greate\"],#sidebar,.post-pagination,.single-breadcrumb.penci-breadcrumb.container,.penci-move-title-above.post-image,#footer-section, .post-related, #comments, .post-share.tags-share-box, .alignleft.wp-caption",
-      "selector": ".right-sidebar.penci_sidebar.container,.penci-home-popular-posts.container,p,ul,li,[href*=\"s0-greate\"],#sidebar,.post-pagination,.single-breadcrumb.penci-breadcrumb.container,.penci-move-title-above.post-image,#footer-section, .post-related, #comments, .post-share.tags-share-box, .alignleft.wp-caption",
-      "domains": [
-        "linegee.net",
-        "intercelestial.com",
-        "teknoasian.com"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "7d73e668-c099-5ecc-99af-e0a102bf59e8",
-      "name": "[style*=\"display: block !important;\"]:shadow([id])",
-      "selector": "[style*=\"display: block !important;\"]:shadow([id])",
-      "domains": [
-        "linegee.net",
-        "intercelestial.com",
-        "teknoasian.com",
-        "pahe.plus"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "4a07276f-d50d-52f0-ae59-573f800fd571",
-      "name": "body[class][style*=\"overflow:\"]:shadow(div[id])",
-      "selector": "body[class][style*=\"overflow:\"]:shadow(div[id])",
-      "domains": [
-        "linegee.net",
-        "intercelestial.com",
-        "teknoasian.com",
-        "pahe.plus"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "d1de03ea-244d-5bc9-95a9-55abfa914924",
-      "name": "[href*=\"adfractal.com\"]",
-      "selector": "[href*=\"adfractal.com\"]",
-      "domains": [
-        "pahe.ink",
-        "linegee.net",
-        "intercelestial.com",
-        "teknoasian.com",
-        "pahe.plus"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "11e850eb-5f1f-58c7-a369-9682ab9bec4b",
-      "name": "[href*=\"admediacore.com\"]",
-      "selector": "[href*=\"admediacore.com\"]",
-      "domains": [
-        "pahe.ink",
-        "linegee.net",
-        "intercelestial.com",
-        "teknoasian.com",
-        "pahe.plus"
-      ],
-      "isEnabled": true,
-      "rank": 0,
-      "note": ""
-    },
-    {
-      "id": "e6d22da5-6626-512f-8e76-91a8a9ca1656",
-      "name": "html > :not(head):not(body)",
-      "selector": "html > :not(head):not(body)",
-      "domains": [
-        "intercelestial.com",
-        "pahe.plus",
-        "srnky.com",
-        "clksz.com",
-        "aii.sh",
-        "lnbzi.com",
-        "tpi.li",
-        "oii.la"
       ],
       "isEnabled": true,
       "rank": 0,

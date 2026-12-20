@@ -5072,6 +5072,18 @@
       "literalOperator": "contains"
     },
     {
+      "id": "5ef446d1-50b0-55c4-8a27-a10a3ee3d0d9",
+      "name": "/ayAnalytics.js",
+      "scope": "url",
+      "matchKind": "literal",
+      "pattern": "/ayAnalytics.js",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "contains"
+    },
+    {
       "id": "7ae0f118-85b9-53e5-a00d-dc2918e507b4",
       "name": "/azion-pulse.js",
       "scope": "url",
@@ -23303,6 +23315,18 @@
       "literalOperator": "contains"
     },
     {
+      "id": "0884be19-4fd5-5e7c-872c-e451e0b91e12",
+      "name": "/report-error?msg=",
+      "scope": "url",
+      "matchKind": "literal",
+      "pattern": "/report-error?msg=",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "contains"
+    },
+    {
       "id": "f9270603-1390-5110-929f-c678c7be74cd",
       "name": "/report_ga_events/*",
       "scope": "url",
@@ -25695,6 +25719,18 @@
       "scope": "url",
       "matchKind": "literal",
       "pattern": "/snowplow.js",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "contains"
+    },
+    {
+      "id": "cf5ba253-b420-5c8d-9826-9f35a74308d9",
+      "name": "/social-pixels-adobe.min.js",
+      "scope": "url",
+      "matchKind": "literal",
+      "pattern": "/social-pixels-adobe.min.js",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -36935,18 +36971,6 @@
       "literalOperator": "exact"
     },
     {
-      "id": "875e985a-7975-513b-af9d-e6ad0cd4b7fb",
-      "name": "1epc8o1tg9zz.com",
-      "scope": "fqdn",
-      "matchKind": "literal",
-      "pattern": "1epc8o1tg9zz.com",
-      "isEnabled": true,
-      "rank": 0,
-      "action": "block",
-      "note": "",
-      "literalOperator": "exact"
-    },
-    {
       "id": "2e1b948f-713a-5e98-90a3-e3fbb72ddc42",
       "name": "26sgmin39.de",
       "scope": "fqdn",
@@ -37204,18 +37228,6 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "adnext.co",
-      "isEnabled": true,
-      "rank": 0,
-      "action": "block",
-      "note": "",
-      "literalOperator": "exact"
-    },
-    {
-      "id": "79f3f73c-27ba-5cc7-9b95-e98a6baead1b",
-      "name": "adnz.co",
-      "scope": "fqdn",
-      "matchKind": "literal",
-      "pattern": "adnz.co",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -37912,6 +37924,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "bxtag.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "eef726c1-5bce-5e62-b493-2a124933e968",
+      "name": "bydata.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "bydata.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -47115,6 +47139,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "bettermeter.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "b48baffc-c6b7-5570-a74b-20769147fa42",
+      "name": "betterstack.net",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "betterstack.net",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -58910,6 +58946,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "luckyorange.net",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "088e639c-34b0-55ec-a2e3-f124b99e9781",
+      "name": "luigisbox.tech",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "luigisbox.tech",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -71493,6 +71541,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "5b37504a-1e7b-5e95-b2e6-230804f13e9d",
+      "name": "vettafi.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "vettafi.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "9f871afe-027f-59df-8bd4-aec823fec046",
       "name": "video.oms.eu",
       "scope": "fqdn",
@@ -75536,6 +75596,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "cc04fa1f-d121-5dae-b722-2a9205aafce5",
+      "name": "abbeybricks.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "abbeybricks.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "f9b2633a-a2e0-5717-b9ef-eabdd6fab3ab",
       "name": "abilityscale.com",
       "scope": "fqdn",
@@ -76148,6 +76220,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "2e407c90-eab8-5607-a8d3-e2fa462b514a",
+      "name": "alchemyjewels.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "alchemyjewels.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "cd9737c9-64ab-5491-a7f8-a0b95c438a91",
       "name": "alertgraph.com",
       "scope": "fqdn",
@@ -76657,6 +76741,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "anxiousapples.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "c759a6c9-4b5c-5165-ae65-cda956bcd547",
+      "name": "apeorganics.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "apeorganics.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -77624,6 +77720,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "a67d3359-7c16-5e81-b08a-bfa0ffb385e4",
+      "name": "beamboons.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "beamboons.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "6d560cc3-3237-51ec-a6e5-5b7d7f2653df",
       "name": "beamvolcano.com",
       "scope": "fqdn",
@@ -77888,6 +77996,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "6ae8599e-c4c5-5217-b3de-c810e7e8cc64",
+      "name": "bestcaradvice.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "bestcaradvice.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "3f82ff57-4d8c-558d-ace3-500472895ffd",
       "name": "bestclimbers.net",
       "scope": "fqdn",
@@ -78061,6 +78181,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "bighornbasin.net",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "bf4de673-6665-53a0-a41c-7915c3ef1f15",
+      "name": "bigpawdesigns.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "bigpawdesigns.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -78433,6 +78565,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "blisscalendar.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "3cdab7e3-fa21-5596-8724-2f3cf6f0170a",
+      "name": "blissfulbackyard.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "blissfulbackyard.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -79249,6 +79393,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "brownmouse.net",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "74afcfea-e3f5-5ad5-82ca-9971eaba086c",
+      "name": "browsecasts.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "browsecasts.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -80996,6 +81152,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "9eae8e09-8ad3-5577-8dba-a6fcc7976549",
+      "name": "clovehall.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "clovehall.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "80b8b821-244d-513e-8392-d09f18603abd",
       "name": "cloverkeys.com",
       "scope": "fqdn",
@@ -82400,6 +82568,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "d2d28ed0-01b7-5ac3-b2f9-8767e7891d00",
+      "name": "cryptcal.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "cryptcal.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "4f706953-0737-58c0-83fe-f1a375ecdd18",
       "name": "crypticgenius.com",
       "scope": "fqdn",
@@ -82964,6 +83144,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "bc6262f4-6a56-5d86-892d-5e882d441499",
+      "name": "darkmeteor.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "darkmeteor.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "749e7e1d-b71f-50b7-aef6-1c5945d9a708",
       "name": "darngavel.com",
       "scope": "fqdn",
@@ -83312,6 +83504,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "4fea07be-5dd9-5467-92aa-efe4cdcca393",
+      "name": "deliciousrev.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "deliciousrev.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "715bbfec-1c12-5522-b514-37aa308467be",
       "name": "deltadigs.com",
       "scope": "fqdn",
@@ -83485,6 +83689,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "detailedkitten.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "8fcbfbdc-f9eb-594f-9ec2-660927a09b3c",
+      "name": "detailmgr.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "detailmgr.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -84061,6 +84277,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "dragonbats.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "ee54cb5c-d347-54bd-92ca-b65e8a3c2607",
+      "name": "dragonlace.net",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "dragonlace.net",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -87320,6 +87548,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "2f7bdfeb-9860-5f72-9000-0ff02195240d",
+      "name": "freshoutlook.net",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "freshoutlook.net",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "0722ec14-7bef-5896-ac16-23f615996a5e",
       "name": "friedone.com",
       "scope": "fqdn",
@@ -90260,6 +90500,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "83848c69-14ed-56ac-887d-4795a6acba98",
+      "name": "infoanalysts.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "infoanalysts.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "3fe6b137-7d46-5b14-b191-4955d89e9e3d",
       "name": "informalbook.com",
       "scope": "fqdn",
@@ -90781,6 +91033,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "jigsawlucky.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "93b4dec1-2fa8-532f-9659-0f0745251665",
+      "name": "jobcompass.net",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "jobcompass.net",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -91544,6 +91808,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "9cc687ae-914a-551f-a9b6-e9923e8575a7",
+      "name": "laughingboot.net",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "laughingboot.net",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "a1166303-e2e7-5cb4-97f9-6465133f2d4a",
       "name": "launchjack.com",
       "scope": "fqdn",
@@ -91796,6 +92072,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "5d7fe5ba-9438-5bde-bcc2-4118bfa0031d",
+      "name": "lightdiner.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "lightdiner.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "a9fdef2b-55c3-5310-bb22-80adda0bc5af",
       "name": "lighteatery.com",
       "scope": "fqdn",
@@ -91909,6 +92197,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "limotrolley.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "d6dae8e5-b91c-5d1a-902c-eb16880ac0a7",
+      "name": "linkmil.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "linkmil.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -93668,6 +93968,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "9cab2224-63b3-58a7-a148-5b71989107cc",
+      "name": "minedcoins.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "minedcoins.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "6b230f33-acc6-5962-b263-d10eae868400",
       "name": "mineinvoice.com",
       "scope": "fqdn",
@@ -94153,6 +94465,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "muddlingthroughcode.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "22cea094-ab66-5593-9700-0bdd29f731e5",
+      "name": "muleoutlaw.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "muleoutlaw.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -99337,6 +99661,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "remixslot.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "e9487141-9b45-55bd-90d2-53f5e5700abf",
+      "name": "remoterange.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "remoterange.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -108164,6 +108500,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "5a860cb6-bdb9-5728-8c72-d45264c749de",
+      "name": "veggiecrypt.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "veggiecrypt.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "5e22dec7-4cc3-5a81-b234-993e9b74ebf0",
       "name": "velvetquasar.com",
       "scope": "fqdn",
@@ -109148,6 +109496,30 @@
       "literalOperator": "exact"
     },
     {
+      "id": "f3d6973b-5ab1-5fbb-9436-0a7bb1fb12e3",
+      "name": "wellscopy.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "wellscopy.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "00a1de31-3ccc-54f5-84d7-cf41e08ef116",
+      "name": "wentasunder.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "wentasunder.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "5a583311-b31d-50e5-a795-72151261566c",
       "name": "westsideglobe.com",
       "scope": "fqdn",
@@ -109297,6 +109669,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "whispermeeting.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "24b2bb05-ff9f-585a-b2b7-0cb76438e389",
+      "name": "wholecustomer.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "wholecustomer.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -109669,6 +110053,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "wizardstrategy.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "bd52582f-e68d-5fd3-b08f-a0d7d5d2411b",
+      "name": "wokenwords.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "wokenwords.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -110395,6 +110791,17 @@
       "scope": "url",
       "matchKind": "regex",
       "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?mensjournal\\.com(?::[0-9]+)?/\\.api/admiral",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
+      "id": "5a4b5a98-3429-5613-b4bb-107b23543c2f",
+      "name": "nationalpost.com/wp-content/client-mu-plugins/pmd-ads/build/js/frontend/pmd-admiral.js",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?nationalpost\\.com(?::[0-9]+)?/wp\\-content/client\\-mu\\-plugins/pmd\\-ads/build/js/frontend/pmd\\-admiral\\.js",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -123429,39 +123836,6 @@
       "literalOperator": "exact"
     },
     {
-      "id": "1590b2c9-6cf9-5df0-a1a2-b5d0aac746e6",
-      "name": "adnz.co/api/ws-events-sink/",
-      "scope": "url",
-      "matchKind": "regex",
-      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?adnz\\.co(?::[0-9]+)?/api/ws\\-events\\-sink/",
-      "isEnabled": true,
-      "rank": 0,
-      "action": "block",
-      "note": ""
-    },
-    {
-      "id": "92996048-88a7-53bb-b332-22ba12fbe41f",
-      "name": "adnz.co/dmp/publisher.js",
-      "scope": "url",
-      "matchKind": "regex",
-      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?adnz\\.co(?::[0-9]+)?/dmp/publisher\\.js",
-      "isEnabled": true,
-      "rank": 0,
-      "action": "block",
-      "note": ""
-    },
-    {
-      "id": "1adffc9c-0737-582f-bb92-044d671f8840",
-      "name": "adnz.co/header.js",
-      "scope": "url",
-      "matchKind": "regex",
-      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?adnz\\.co(?::[0-9]+)?/header\\.js",
-      "isEnabled": true,
-      "rank": 0,
-      "action": "block",
-      "note": ""
-    },
-    {
       "id": "00773469-230b-56ef-bb78-9101b1afdee7",
       "name": "adobedc.net/collector/",
       "scope": "url",
@@ -125188,6 +125562,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "analytics.gtflixtv.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "b02f1cfa-5f8d-5c1f-89ea-6d70146ae45a",
+      "name": "analytics.iatitools.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "analytics.iatitools.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -130021,11 +130407,11 @@
       "note": ""
     },
     {
-      "id": "ffeed7ff-2b1d-501f-b4b8-85057566a653",
-      "name": "cdn.tds.bid/bid.js",
+      "id": "b92f13c5-7b85-53ba-9615-dc08df8b7248",
+      "name": "cdn.thenewsbox.net/m/impression",
       "scope": "url",
       "matchKind": "regex",
-      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?cdn\\.tds\\.bid(?::[0-9]+)?/bid\\.js",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?cdn\\.thenewsbox\\.net(?::[0-9]+)?/m/impression",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -137219,6 +137605,18 @@
       "note": ""
     },
     {
+      "id": "0cbb99ff-6dee-53dc-9e01-2ff2ca24b483",
+      "name": "gmn.gloo.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "gmn.gloo.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "523d3587-d770-58a2-adcc-c96f00985854",
       "name": "go.activengage.com",
       "scope": "fqdn",
@@ -139462,6 +139860,17 @@
       "literalOperator": "exact"
     },
     {
+      "id": "3b49d1cb-04b1-5066-995c-9ece33a2e5b8",
+      "name": "kameleoon.io/active-script/event?",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?kameleoon\\.io(?::[0-9]+)?/active\\-script/event\\?",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
       "id": "0cb3c0d7-6d7b-5ff2-a8bc-fb68e0f7f1a1",
       "name": "kameleoon.io/visit/",
       "scope": "url",
@@ -140812,6 +141221,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "ma.logsss.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "0efd0dd2-ef05-5254-bfae-6a15d6a8515f",
+      "name": "maestro-ue1.tps.dv.tech",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "maestro-ue1.tps.dv.tech",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -144006,6 +144427,17 @@
       "literalOperator": "exact"
     },
     {
+      "id": "075fe629-8e7a-5fc7-bfac-cc8bf415c179",
+      "name": "pbs.yahoo.com/setuid",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?pbs\\.yahoo\\.com(?::[0-9]+)?/setuid",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
       "id": "2b69de4d-fa06-59b3-8127-6a2a3f400284",
       "name": "pc161021.com/scripts/noui/eventlogger.js",
       "scope": "url",
@@ -145865,6 +146297,18 @@
       "note": ""
     },
     {
+      "id": "b6696d4f-8b09-5dda-bc06-71321953559d",
+      "name": "px.f4pz.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "px.f4pz.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "f3406cd4-4e61-5bae-8821-028d95f8cd5b",
       "name": "px.marchex.io",
       "scope": "fqdn",
@@ -145894,6 +146338,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "px.owneriq.net",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "3c6743f6-031b-5543-bb79-fb92e2bdfc9b",
+      "name": "px.tds.bid",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "px.tds.bid",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -160293,17 +160749,6 @@
       "note": ""
     },
     {
-      "id": "19a4d22c-a71e-5e8d-a4da-98d7699c895e",
-      "name": "adnz.co/semantiq/semantiq.js",
-      "scope": "url",
-      "matchKind": "regex",
-      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?adnz\\.co(?::[0-9]+)?/semantiq/semantiq\\.js",
-      "isEnabled": true,
-      "rank": 0,
-      "action": "block",
-      "note": ""
-    },
-    {
       "id": "852922b2-1d92-5f87-aa9f-4a2ff922d0be",
       "name": "advantage.digitalsunray.com",
       "scope": "fqdn",
@@ -162255,6 +162700,17 @@
       "action": "block",
       "note": "",
       "literalOperator": "exact"
+    },
+    {
+      "id": "7c87e82c-3c73-501b-938e-a01490579a4e",
+      "name": "checkout.tabby.ai/dp-event-collector/",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?checkout\\.tabby\\.ai(?::[0-9]+)?/dp\\-event\\-collector/",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
     },
     {
       "id": "299a5a13-4a91-5d93-ab4e-5ef9940f4658",
@@ -174656,6 +175112,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "800ca3e9-0ec4-52b5-a5af-9c7544fae2f8",
+      "name": "analytics-v2.eip.telegraph.co.uk",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "analytics-v2.eip.telegraph.co.uk",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "3ba0c4e5-ef37-56b9-85c7-cc85112f9576",
       "name": "analytics-wcms.joins.net",
       "scope": "fqdn",
@@ -175698,6 +176166,17 @@
       "note": ""
     },
     {
+      "id": "a2afd855-8697-5bfc-994e-605aa98ab61c",
+      "name": "apis.roblox.com/beacon-api/v1/measurements",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?apis\\.roblox\\.com(?::[0-9]+)?/beacon\\-api/v1/measurements",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
       "id": "01d3d4f3-9a1d-5fca-8443-1c988671f09b",
       "name": "aplus.qwen.ai/aplus.monitor.load_cna_success?",
       "scope": "url",
@@ -176476,6 +176955,17 @@
       "note": ""
     },
     {
+      "id": "8d37dc57-509b-5cc3-a766-bb7a2c07b27e",
+      "name": "benzinga.com/www/data_collector",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?benzinga\\.com(?::[0-9]+)?/www/data_collector",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
       "id": "154c8202-ad68-5baa-9584-a1907a47598a",
       "name": "beoecomapim.bang-olufsen.com",
       "scope": "fqdn",
@@ -176764,6 +177254,17 @@
       "scope": "url",
       "matchKind": "regex",
       "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?bmoharris\\.com(?::[0-9]+)?/www/assets/analytics/loader\\.js",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
+      "id": "c841b368-3f0f-5c1c-9a48-52ab836cc161",
+      "name": "bmwblog.com/1MvdRufwopDv.js",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?bmwblog\\.com(?::[0-9]+)?/1MvdRufwopDv\\.js",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -177552,6 +178053,17 @@
       "scope": "url",
       "matchKind": "regex",
       "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?chat\\.deepseek\\.com(?::[0-9]+)?/api/v0/telemetry",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
+      "id": "c884ff1f-e4cf-5514-bcbd-a1b0d8908708",
+      "name": "chat.deepseek.com/static/fp.min.js",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?chat\\.deepseek\\.com(?::[0-9]+)?/static/fp\\.min\\.js",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -178692,6 +179204,17 @@
       "note": ""
     },
     {
+      "id": "863b4551-8568-5039-ba60-92b95571c8f7",
+      "name": "conservativebrief.com/18ep/",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?conservativebrief\\.com(?::[0-9]+)?/18ep/",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
       "id": "20a5846e-a45d-5e6f-9215-c7fdc54ed4d7",
       "name": "console-telemetry.oci.oraclecloud.com",
       "scope": "fqdn",
@@ -179074,6 +179597,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "d.analyticsmania.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "0ca104a0-5697-544c-b81a-dd5365128812",
+      "name": "d.fredrin.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "d.fredrin.com",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -179848,6 +180383,17 @@
       "scope": "url",
       "matchKind": "regex",
       "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?dotesports\\.com(?::[0-9]+)?/sp\\.js",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
+      "id": "4d0eef0b-d081-5a11-9047-fb8ec650e0d8",
+      "name": "download.amd.com/js/analytics/analyticscore-min.js",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?download\\.amd\\.com(?::[0-9]+)?/js/analytics/analyticscore\\-min\\.js",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -181585,11 +182131,22 @@
       "literalOperator": "exact"
     },
     {
-      "id": "9a299475-bab1-59b2-baa7-c8bd6f76d854",
-      "name": "figma.com/api/figment-proxy/",
+      "id": "dcb37499-1376-50cc-9b0c-f32375f13404",
+      "name": "figma.com/api/figment-proxy/monitor",
       "scope": "url",
       "matchKind": "regex",
-      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?figma\\.com(?::[0-9]+)?/api/figment\\-proxy/",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?figma\\.com(?::[0-9]+)?/api/figment\\-proxy/monitor",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
+      "id": "9cf25824-e52c-5448-bc27-2901ec282c49",
+      "name": "figma.com/api/figment-proxy/user-support?",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?figma\\.com(?::[0-9]+)?/api/figment\\-proxy/user\\-support\\?",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -183475,6 +184032,17 @@
       "note": ""
     },
     {
+      "id": "e3f7d7b9-ae98-5adf-aa34-9ca588a4d990",
+      "name": "hostelworld.com/metrics/",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?hostelworld\\.com(?::[0-9]+)?/metrics/",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
       "id": "a42cf03f-aca0-523b-b63c-900e1242aafc",
       "name": "hostinger.com/api-proxy/api/sentry/",
       "scope": "url",
@@ -183634,6 +184202,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "htrace.wetvinfo.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "6b37d7ea-a442-58b3-b14a-fb97510e4e54",
+      "name": "hub2.eldorado.gg",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "hub2.eldorado.gg",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -184210,6 +184790,18 @@
       "scope": "fqdn",
       "matchKind": "literal",
       "pattern": "insights.builderprofile.aws.dev",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
+      "id": "c8304d45-4d05-5ad3-b05e-fffefcb63796",
+      "name": "insights.pickr.com.au",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "insights.pickr.com.au",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -191119,6 +191711,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "762c4905-6091-52aa-a919-c41b7f3374e8",
+      "name": "rudtrack.theepochtimes.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "rudtrack.theepochtimes.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "bdf04cd8-51c8-561a-9e12-535cfb507576",
       "name": "rum.api.intuit.com",
       "scope": "fqdn",
@@ -193894,6 +194498,17 @@
       "note": ""
     },
     {
+      "id": "fe7b3a0a-bc50-5895-a0ee-c78c070945d3",
+      "name": "subsapi.epoch.cloud/db/senddata",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?subsapi\\.epoch\\.cloud(?::[0-9]+)?/db/senddata",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
       "id": "c9c37930-8c9c-54e7-a622-e4571053e45a",
       "name": "substrate.office.com/search/api/v1/events",
       "scope": "url",
@@ -194937,6 +195552,18 @@
       "literalOperator": "exact"
     },
     {
+      "id": "411c489b-4c8f-540f-94b2-395be2600c0d",
+      "name": "tc.prusa3d.com",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "tc.prusa3d.com",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "a3083add-12e0-5726-a7ec-40993269c4bf",
       "name": "||tccd.douglas.",
       "scope": "url",
@@ -195198,6 +195825,17 @@
       "scope": "url",
       "matchKind": "regex",
       "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?theblock\\.co(?::[0-9]+)?/api/analytics",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
+      "id": "49aac458-fe22-5a64-92ce-47ecd4a586c8",
+      "name": "theblock.co/metrics/",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?theblock\\.co(?::[0-9]+)?/metrics/",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -196874,6 +197512,17 @@
       "scope": "url",
       "matchKind": "regex",
       "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?typepad\\.com(?::[0-9]+)?/t/stats\\?",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
+      "id": "8ac02c0d-cee8-51c0-b9cb-f0f496230745",
+      "name": "u.hwstatic.com/hw/hotjar/",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?u\\.hwstatic\\.com(?::[0-9]+)?/hw/hotjar/",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -640089,6 +640738,17 @@
       "scope": "url",
       "matchKind": "regex",
       "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?mosoah\\.com(?::[0-9]+)?/analytics\\.js",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
+      "id": "e915a6d1-0587-5bd4-859d-01758d8a40c4",
+      "name": "razi.sa/_app/e/api/s/track",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?razi\\.sa(?::[0-9]+)?/_app/e/api/s/track",
       "isEnabled": true,
       "rank": 0,
       "action": "block",

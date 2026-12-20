@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-14T07:19:32+00:00",
+  "generatedAt": "2026-12-20T20:59:33+00:00",
   "inputDir": "sources/ublock-origin/flat",
   "profiles": {
     "ads": {
-      "inputRules": 23448,
-      "acceptedBlockRules": 1040,
-      "acceptedCosmeticRules": 4424,
+      "inputRules": 23425,
+      "acceptedBlockRules": 1047,
+      "acceptedCosmeticRules": 4425,
       "quarantinedBlockRules": 0,
       "duplicateRules": 1,
       "skipped": {
-        "advanced_rule": 9497,
-        "allowlist": 2077,
+        "advanced_rule": 9479,
+        "allowlist": 2073,
         "negated_domain": 17,
-        "unsupported_cosmetic_selector": 1664,
+        "unsupported_cosmetic_selector": 1655,
         "unsupported_domain_scope": 1050,
-        "unsupported_modifier": 3515,
-        "unsupported_url_pattern": 162,
+        "unsupported_modifier": 3516,
+        "unsupported_url_pattern": 161,
         "unsupported_webkit_regex_brace_quantifier": 1
       }
     },
     "mobileEffective": {
-      "inputRules": 23595,
-      "acceptedBlockRules": 1039,
-      "acceptedCosmeticRules": 4492,
+      "inputRules": 23572,
+      "acceptedBlockRules": 1046,
+      "acceptedCosmeticRules": 4493,
       "quarantinedBlockRules": 0,
       "duplicateRules": 1,
       "skipped": {
-        "advanced_rule": 9522,
-        "allowlist": 2086,
+        "advanced_rule": 9504,
+        "allowlist": 2082,
         "negated_domain": 17,
-        "unsupported_cosmetic_selector": 1688,
+        "unsupported_cosmetic_selector": 1679,
         "unsupported_domain_scope": 1066,
-        "unsupported_modifier": 3521,
-        "unsupported_url_pattern": 162,
+        "unsupported_modifier": 3522,
+        "unsupported_url_pattern": 161,
         "unsupported_webkit_regex_brace_quantifier": 1
       }
     },

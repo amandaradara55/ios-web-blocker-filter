@@ -2,6 +2,18 @@
   "web-block-filter-version": "1.0",
   "block-rules": [
     {
+      "id": "42422554-a920-57fc-ab70-089c2bd891f7",
+      "name": "stralia.link",
+      "scope": "fqdn",
+      "matchKind": "literal",
+      "pattern": "stralia.link",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": "",
+      "literalOperator": "exact"
+    },
+    {
       "id": "1dd366c3-289d-5a52-b75f-1c3b55f91675",
       "name": "lnkx.one",
       "scope": "fqdn",
@@ -4968,6 +4980,17 @@
       "scope": "url",
       "matchKind": "regex",
       "pattern": "://apple\\-.*\\.cn/account_int/",
+      "isEnabled": true,
+      "rank": 0,
+      "action": "block",
+      "note": ""
+    },
+    {
+      "id": "3d0c4011-11d6-517f-b8b6-e6e072820882",
+      "name": "5ch.io/test/read.cgi/_tadaima/",
+      "scope": "url",
+      "matchKind": "regex",
+      "pattern": "^[A-Za-z][A-Za-z0-9+.-]*://(?:[^/]+\\.)?5ch\\.io(?::[0-9]+)?/test/read\\.cgi/_tadaima/",
       "isEnabled": true,
       "rank": 0,
       "action": "block",
@@ -15373,10 +15396,11 @@
       "note": ""
     },
     {
-      "id": "ec8dae40-e471-581a-8409-af80945f32ba",
+      "id": "302bdf08-2be7-5e03-8dd0-53e1ee06a9ea",
       "name": ".ad",
       "selector": ".ad",
       "domains": [
+        "karapaia.com",
         "hitorikoubou.com",
         "chonborista.com",
         "tsuyatt.com",
@@ -15776,6 +15800,105 @@
       "note": ""
     },
     {
+      "id": "465ab807-bdbf-5eb6-a270-36a3f3146f82",
+      "name": ".play-top-ad",
+      "selector": ".play-top-ad",
+      "domains": [
+        "tabooyna.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "fec656b6-e35a-5ab4-9ca8-f2a9331524ab",
+      "name": "#turn-summary-ad-footer",
+      "selector": "#turn-summary-ad-footer",
+      "domains": [
+        "tabooyna.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "9db7791f-5fe2-57c8-a1af-c1711cff142e",
+      "name": "[aria-label=\"Advertisement\"]",
+      "selector": "[aria-label=\"Advertisement\"]",
+      "domains": [
+        "world-tt.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "f94a37a4-f6bd-5f88-958d-47cd38abce6c",
+      "name": "div[class$=\"_ad\"]",
+      "selector": "div[class$=\"_ad\"]",
+      "domains": [
+        "world-tt.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "b99c165c-e46d-52c5-a5d8-0ad896bb7a27",
+      "name": "div[class$=\"Slot\"]:not(#okoku-article-ad-pc-host)",
+      "selector": "div[class$=\"Slot\"]:not(#okoku-article-ad-pc-host)",
+      "domains": [
+        "world-tt.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "1794c849-3a8b-56b2-8f6c-7839a071ab01",
+      "name": ".textBanner",
+      "selector": ".textBanner",
+      "domains": [
+        "bcnretail.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "d88a2759-9441-5189-98cd-cca998aa9be6",
+      "name": ".ad-preview-overlay",
+      "selector": ".ad-preview-overlay",
+      "domains": [
+        "goxfile.net"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "9e49245b-0d37-5e1b-993b-1d90f0645e6c",
+      "name": "a.banner[href^=\"https://hr.geeq.co.jp/\"]",
+      "selector": "a.banner[href^=\"https://hr.geeq.co.jp/\"]",
+      "domains": [
+        "gamemakers.jp"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "8e232af5-750c-5ad3-8b03-737e182deaf6",
+      "name": "a.banner[href^=\"https://www.amazon.co.jp/\"]",
+      "selector": "a.banner[href^=\"https://www.amazon.co.jp/\"]",
+      "domains": [
+        "gamemakers.jp"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
       "id": "4e0e7e4d-b824-5d65-8eb5-fd98858616b1",
       "name": "#pc-footer-ad",
       "selector": "#pc-footer-ad",
@@ -16114,6 +16237,28 @@
       "selector": "section[class^=\"deals-\"]",
       "domains": [
         "kasemato.net"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "950c9891-828d-5a6f-a9a3-c92646b16e08",
+      "name": "#adsChromeBottom",
+      "selector": "#adsChromeBottom",
+      "domains": [
+        "read.amazon.co.jp"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "90215034-bc62-5e47-a7ff-fe3f5af2d8a3",
+      "name": ".kw-timed-preroll-layout",
+      "selector": ".kw-timed-preroll-layout",
+      "domains": [
+        "read.amazon.co.jp"
       ],
       "isEnabled": true,
       "rank": 0,
@@ -16509,6 +16654,28 @@
       "note": ""
     },
     {
+      "id": "3997cdae-f539-55f2-b43b-56bde502883c",
+      "name": "[data-track] a",
+      "selector": "[data-track] a",
+      "domains": [
+        "socialxup.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "16435343-fc1d-5c72-bbda-7297582b281d",
+      "name": "div[role=\"complementary\"] > div > div > div:not([class=\"flex items-center gap-2.5 rounded-lg p-2 hover:bg-gray-50 transition-colors\"])",
+      "selector": "div[role=\"complementary\"] > div > div > div:not([class=\"flex items-center gap-2.5 rounded-lg p-2 hover:bg-gray-50 transition-colors\"])",
+      "domains": [
+        "socialxup.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
       "id": "f5145497-85b8-5933-8aad-866797ac3b7a",
       "name": "a[data-track=\"popular_growth_click\"]",
       "selector": "a[data-track=\"popular_growth_click\"]",
@@ -16663,11 +16830,11 @@
       "note": ""
     },
     {
-      "id": "6e20c380-8306-5848-8469-958779482cea",
+      "id": "60e07d3e-b91a-5edb-8822-388416fb19e8",
       "name": "#ipob",
       "selector": "#ipob",
       "domains": [
-        "syosetu.chat"
+        "syosetu.pink"
       ],
       "isEnabled": true,
       "rank": 0,
@@ -40622,11 +40789,11 @@
       "note": ""
     },
     {
-      "id": "02d955fe-f62a-5c92-9b5d-13491c70fdc1",
+      "id": "a622699a-d544-5771-a036-23359d60bc6f",
       "name": "div[style^=\"max-width:700px\"]",
       "selector": "div[style^=\"max-width:700px\"]",
       "domains": [
-        "jmanga.global"
+        "jmanga.press"
       ],
       "isEnabled": true,
       "rank": 0,
@@ -59977,24 +60144,22 @@
       "note": ""
     },
     {
-      "id": "30a05e04-6d00-5b12-8d68-2d7eb71b18d9",
+      "id": "bf59a137-3073-54e2-8999-5b5b85afef36",
       "name": "#adv_dmm_main",
       "selector": "#adv_dmm_main",
       "domains": [
-        "erogamescape.org",
-        "erogamescape.dyndns.org"
+        "erogamescape.org"
       ],
       "isEnabled": true,
       "rank": 0,
       "note": ""
     },
     {
-      "id": "b38bcaf7-2ae4-5bd8-9017-fb614e39ddae",
+      "id": "904f2dc9-764b-51f6-aef8-e1b1462f76e8",
       "name": "#toContents + div[style=\"margin-bottom: 20px;\"]",
       "selector": "#toContents + div[style=\"margin-bottom: 20px;\"]",
       "domains": [
-        "erogamescape.org",
-        "erogamescape.dyndns.org"
+        "erogamescape.org"
       ],
       "isEnabled": true,
       "rank": 0,
@@ -68058,14 +68223,13 @@
       "note": ""
     },
     {
-      "id": "ae8b12ea-c9bc-5edf-9433-9c2e5229f50d",
+      "id": "606b66b3-c113-5d22-b66c-b440c71561e8",
       "name": "div[id^=\"ad_\"]",
       "selector": "div[id^=\"ad_\"]",
       "domains": [
         "zyuken.net",
         "syosetu.org",
         "erogamescape.org",
-        "erogamescape.dyndns.org",
         "golfdigest.co.jp",
         "nosweb.jp",
         "freefielder.jp",
@@ -72633,10 +72797,11 @@
       "note": ""
     },
     {
-      "id": "6233e31a-82ac-541c-8186-c7d9d5e0288a",
+      "id": "d7660528-7faf-57ff-8b03-a1698469afcf",
       "name": ".product-item-box",
       "selector": ".product-item-box",
       "domains": [
+        "24wireless.info",
         "gameboku.com",
         "solomon-review.net",
         "zack-it.com",
@@ -80408,6 +80573,17 @@
       "selector": ".hotentry",
       "domains": [
         "aniplexplus.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "6c0175fb-11a2-564a-8a96-f7cbd3056bdf",
+      "name": "iframe[id^=\"aswift_\"]",
+      "selector": "iframe[id^=\"aswift_\"]",
+      "domains": [
+        "sekai-kabuka.com"
       ],
       "isEnabled": true,
       "rank": 0,
@@ -97366,6 +97542,17 @@
       "selector": "div[id^=\"ad_special\"]",
       "domains": [
         "itest.bbspink.com"
+      ],
+      "isEnabled": true,
+      "rank": 0,
+      "note": ""
+    },
+    {
+      "id": "d547d444-8841-5eb3-9209-9c69e73d6565",
+      "name": ".itest-ad",
+      "selector": ".itest-ad",
+      "domains": [
+        "itest.5ch.io"
       ],
       "isEnabled": true,
       "rank": 0,

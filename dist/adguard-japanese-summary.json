@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-14T07:19:28+00:00",
+  "generatedAt": "2026-12-20T20:59:28+00:00",
   "inputDir": "sources/adguard-japanese",
   "sections": {
     "adservers.txt": {
-      "inputRules": 378,
-      "acceptedBlockRules": 341,
+      "inputRules": 379,
+      "acceptedBlockRules": 342,
       "quarantinedBlockRules": 0,
       "acceptedCosmeticRules": 0,
       "duplicateRules": 0,
@@ -21,23 +21,23 @@
       "skipped": {}
     },
     "allowlist.txt": {
-      "inputRules": 367,
+      "inputRules": 368,
       "acceptedBlockRules": 0,
       "quarantinedBlockRules": 0,
       "acceptedCosmeticRules": 0,
       "duplicateRules": 0,
       "skipped": {
-        "excluded_section": 367
+        "excluded_section": 368
       }
     },
     "antiadblock.txt": {
-      "inputRules": 523,
+      "inputRules": 528,
       "acceptedBlockRules": 0,
       "quarantinedBlockRules": 0,
       "acceptedCosmeticRules": 0,
       "duplicateRules": 0,
       "skipped": {
-        "excluded_section": 523
+        "excluded_section": 528
       }
     },
     "general_elemhide.txt": {
@@ -51,13 +51,13 @@
       }
     },
     "general_extensions.txt": {
-      "inputRules": 260,
+      "inputRules": 261,
       "acceptedBlockRules": 0,
       "quarantinedBlockRules": 0,
       "acceptedCosmeticRules": 0,
       "duplicateRules": 0,
       "skipped": {
-        "excluded_section": 260
+        "excluded_section": 261
       }
     },
     "general_url.txt": {
@@ -71,34 +71,34 @@
       }
     },
     "specific.txt": {
-      "inputRules": 10587,
-      "acceptedBlockRules": 771,
+      "inputRules": 10614,
+      "acceptedBlockRules": 772,
       "quarantinedBlockRules": 0,
-      "acceptedCosmeticRules": 7241,
+      "acceptedCosmeticRules": 7256,
       "duplicateRules": 1,
       "skipped": {
-        "advanced_rule": 1052,
+        "advanced_rule": 1057,
         "allowlist": 4,
-        "unsupported_cosmetic_selector": 980,
+        "unsupported_cosmetic_selector": 985,
         "unsupported_domain_scope": 49,
         "unsupported_modifier": 395,
-        "unsupported_url_pattern": 94
+        "unsupported_url_pattern": 95
       }
     }
   },
   "totals": {
-    "blockRules": 1186,
+    "blockRules": 1188,
     "disabledBlockRules": 2,
-    "cosmeticRules": 7390,
+    "cosmeticRules": 7405,
     "duplicateRules": 1,
     "skipped": {
-      "advanced_rule": 1052,
+      "advanced_rule": 1057,
       "allowlist": 4,
-      "excluded_section": 1150,
-      "unsupported_cosmetic_selector": 980,
+      "excluded_section": 1157,
+      "unsupported_cosmetic_selector": 985,
       "unsupported_domain_scope": 53,
       "unsupported_modifier": 779,
-      "unsupported_url_pattern": 94
+      "unsupported_url_pattern": 95
     }
   }
 }
